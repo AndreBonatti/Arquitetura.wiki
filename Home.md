@@ -9,6 +9,8 @@
 
 ![](https://github.com/AndreBonatti/Arquitetura/blob/main/images/JVM_1.png)
 
+![](https://github.com/AndreBonatti/Arquitetura/blob/main/images/JVM_2.png)
+
 
 `CONCEITO ORIENTÇÃO OBJETO`
 
