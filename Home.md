@@ -21,9 +21,11 @@
 
 ### [Material GC](https://www.oodlestechnologies.com/blogs/Types-of-Garbage-Collectors-in-Java/)<br/>
 ### Serial Garbage Collector (-XX:+UseSerialGC)<br/>
-### Parallel Garbage Collector (-XX:+UseParallelGC)<br/>
+### Parallel Garbage Collector (-XX:+UseParallelGC) - default java 7,8<br/>
 ### CMS Garbage Collector (-XX:+UseConcMarkSweepGC)<br/>
-### G1 Garbage Collector (–XX:+UseG1GC)<br/><br/><br/>
+### G1 Garbage Collector (–XX:+UseG1GC) - default java 9,10<br/>
+### Z Garbage Collector (-XX:+UseZGC) - default java 11<br/>
+<br/><br/>
 
 ![](https://github.com/AndreBonatti/Arquitetura/blob/main/images/JVM_2.png)
 
