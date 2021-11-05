@@ -24,7 +24,7 @@
 ### Parallel Garbage Collector (-XX:+UseParallelGC) - default java 7,8<br/>
 ### CMS Garbage Collector (-XX:+UseConcMarkSweepGC)<br/>
 ### G1 Garbage Collector (–XX:+UseG1GC) - default java 9,10<br/>
-### Z Garbage Collector (-XX:+UseZGC) - default java 11<br/>
+### Z Garbage Collector (-XX:+UseZGC) - default java 11 [doc](https://wiki.openjdk.java.net/display/zgc/Main)<br/>
 <br/><br/>
 
 ![](https://github.com/AndreBonatti/Arquitetura/blob/main/images/JVM_2.png)
