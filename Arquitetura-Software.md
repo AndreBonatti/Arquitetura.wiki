@@ -42,7 +42,7 @@ As palavras abaixo, isoladas, podem ter diferentes significados e até podemos u
 Vantagem Competitiva: Fatores, características ou qualidades, que possibilitam a uma empresa que supere seus concorrentes.
 **Imposto**: É o tributo cuja obrigação tem por fato gerador uma situação independente de qualquer atividade estatal específica, relativa ao contribuinte.
 
-## Bounded Contexts
+**Bounded Contexts**
 
 	Os Bounded Contexts ou contextos delimitados. Cada contexto possui suas responsabilidades claramente definidas que por sua vez pode ter sua própria linguagem Ubíqua. A utilização de histórias e levantamento do escopo do projeto com o Domain Expert auxilia no processo de delimitação de contexto.
 
@@ -56,7 +56,7 @@ Vantagem Competitiva: Fatores, características ou qualidades, que possibilitam 
 * Finaliza a venda
 * Emite os impostos
 
-## Modelagem Estratégica
+**Modelagem Estratégica**
 
 A Modelagem Estratégica é a definição dos contextos que utilizaremos no sistema.
  
@@ -67,11 +67,11 @@ O core principal de um ERP é a compra de insumos, a venda (produto/serviço), a
 Temos áreas genéricas, onde podemos compartilhar com outros serviços, terceirizar através de integração. Nela temos a logística, pagamento (gateways), pedido interno (site/aplicativo), pedido externo (marketplace), cliente podendo compartilhar os cadastros para não haver várias redundâncias.
 Por último ficou com uma parte mais técnica, onde acaba fazendo o monitoramento dos serviços e centralização, uma parte mais reativa da TI, muito usado no conceito cloud, para aumento ou redução de carga de trabalho e alertas de limites, para não haver colapsos nos serviços e garantir disponibilidade.
 
-## Context Map
+**Context Map**
  
 Observando o Context Map que organizamos, concluímos que o DDD é uma questão de relacionamento e de entendimento de linguagem ubíqua, assim como o funcionamento dos contextos e seus relacionamentos.
 
-## Arquitetura Contextual
+**Arquitetura Contextual**
 A partir do momento que temos o Context Map definido, podemos avançar para a arquitetura, que já é uma forma mais técnica de entendimento.
  
 
@@ -99,8 +99,7 @@ Modelo design comum pastas utilizados por desenvolvedores.
 
 Custos grandes de acoplamento, onde a lógica de business pode estar em várias partes do código se tornando de difícil legibilidade e alto custo de manutenibilidade.
 
-Hexagonal Architecture “VISÃO SOFTWARE”
-(Alistair Cockburn)
+## Hexagonal Architecture “VISÃO SOFTWARE” (Alistair Cockburn)
 
 O conceito de Arquitetura Hexagonal foi proposto por Alistair Cockburn, em meados dos anos 90. Os objetivos de uma Arquitetura Hexagonal tem pontos parecidos com os de uma Arquitetura Limpa, a ideia é construir sistemas que favorecem reusabilidade de código, alta coesão, baixo acoplamento, independência de tecnologia e que são mais fáceis de serem testados.
 
