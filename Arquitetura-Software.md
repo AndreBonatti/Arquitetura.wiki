@@ -4,7 +4,7 @@
 
 O conceito de DDD é uma abordagem de modelagem de software que segue um conjunto de práticas com objetivo de facilitar a implementação de complexas regras e processos de negócios que tratamos como domínio.
 
-## Os 3 princípios do DDD
+### Os 3 princípios do DDD
 
 **O que é domínio?**
 Domínio é o coração do negócio em que você está trabalhando. É baseado em um conjunto de ideias, conhecimento e processos de negócio. É a razão de o negócio existir. Sem o domínio todo o sistema, todos os processos auxiliares, não servirá para nada. Se uma empresa existe, é porque ela tem um core business e, normalmente, esse core business é composto pelo domínio principal.
@@ -25,7 +25,7 @@ São termos que você, desenvolvedor, ignora e é fundamental conhecê-los, pois
 Podemos falar do termo usuário. Alguns entenderão como alguém logado no sistema. Outros poderão chamar de cliente e ainda terão aqueles que entenderão como qualquer aplicação que se conecta com o sistema.
 Veja que utilizamos a mesma palavra com significados diferentes e não estão errados. Esse termo terá um significado diferente, dependendo de cada negócio ou realidade empresarial. Por esse motivo é importante extrair essa linguagem Ubíqua. O time de desenvolvimento falará diretamente com o Domain Expert, que é a pessoa que trabalha na empresa e conhece o negócio, utiliza seus sistemas e opera muitas vezes seus processos.
 
-## Exemplo prático
+### Exemplo prático
 
 **Linguagem Ubíqua**
 A ideia principal é você fazer a ligação da Linguagem Ubíqua entre os Experts no Negócio e a equipe desenvolvimento. Quando eles conseguem definir quais são os termos que eles mais irão utilizar, essa extração fará toda a diferença no processo de desenvolvimento e comunicação na aplicação. Quando utilizamos a Linguagem Ubíqua é muito importante que esteja tudo organizado e extraído.
