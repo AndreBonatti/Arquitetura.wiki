@@ -1,61 +1,62 @@
-Domain Driver Design - DDD | “VISÃO GESTÃO”
-(Eric Evans)
+## Domain Driver Design - DDD | “VISÃO GESTÃO” (Eric Evans)
 
 O conceito de DDD é uma abordagem de modelagem de software que segue um conjunto de práticas com objetivo de facilitar a implementação de complexas regras e processos de negócios que tratamos como domínio.
 
-Os 3 princípios do DDD
+## Os 3 princípios do DDD
 
-•	O que é domínio?
+**O que é domínio?**
 Domínio é o coração do negócio em que você está trabalhando. É baseado em um conjunto de ideias, conhecimento e processos de negócio. É a razão de o negócio existir. Sem o domínio todo o sistema, todos os processos auxiliares, não servirá para nada. Se uma empresa existe, é porque ela tem um core business e, normalmente, esse core business é composto pelo domínio principal.
 Resumindo, sempre que se falar em domínio, estaremos falando da razão daquele software existir. Sem aquele ponto principal, não há razão para o desenvolvimento do software.
 
-•	Exploração de Modelos e Formas Criativas
+**Exploração de Modelos e Formas Criativas**
 Quando falamos em DDD — Domain Driven Design, não falamos apenas em desenvolver um software, mas sim em entender a modelagem do projeto como um todo. Se você não souber modelar o software, não conseguirá fazê-lo crescer e ser mantido a médio e longo prazo.
 O DDD preza que a equipe de desenvolvimento faça parte do processo, entendendo o negócio e todos os seus modelos nos diferentes ângulos e não somente participando de reuniões com especialistas.
 Fazendo um relacionamento com o mundo dos serviços, o novo perfil dos desenvolvedores faz com que o time participe de todo o processo, desde o levantamento de requisitos até o contato com o Domain Expert. Antigamente apenas o codificava.
 Suponha que você irá desenvolver um ERP, um sistema bem grande, que tenha diversas áreas e contextos. Quando esse sistema começa a crescer, pode ficar impossível mantê-lo, não necessariamente devido ao código, mas sim pelo fato de não saber mais a relação de uma entidade com a outra, de um ponto com o outro e suas relações de negócio.
 
-•	Linguagem Ubíqua
+**Linguagem Ubíqua**
 Um dos pontos importantes do DDD, onde 99% das pessoas acabam ignorando, que é falar e extrair a linguagem Ubíqua. A Linguagem Ubíqua é a linguagem falada no dia a dia, no contexto da empresa. É a linguagem que utiliza as terminologias da realidade do negócio.
 Num sistema de gestão empresarial ERP, tem que se dominar as termologias utilizada B2B, B2C, brainstorm, marketing, público alvo, etc. As vezes cada área interna da empresa, tem suas próprias termologias, e ou falar uma palavra que tenha significados ou objetivos diferentes em determinadas áreas, como meta, na venda pode ser mensurado em valor monetário e na marketing captação de clientes novos “leads” para fechar negócio. Ou cliente para área de TI são todos que tem acesso aos sistemas, cliente para os demais funcionários são quem traz dinheiro a empresa, compra seus produtos ou serviços.
 São termos que você, desenvolvedor, ignora e é fundamental conhecê-los, pois a falta de entendimento dessa terminologia do dia a dia é o primeiro passo para o software dar errado.
 
-•	O contexto é tudo quando falamos em DDD
+**O contexto é tudo quando falamos em DDD**
 Podemos falar do termo usuário. Alguns entenderão como alguém logado no sistema. Outros poderão chamar de cliente e ainda terão aqueles que entenderão como qualquer aplicação que se conecta com o sistema.
 Veja que utilizamos a mesma palavra com significados diferentes e não estão errados. Esse termo terá um significado diferente, dependendo de cada negócio ou realidade empresarial. Por esse motivo é importante extrair essa linguagem Ubíqua. O time de desenvolvimento falará diretamente com o Domain Expert, que é a pessoa que trabalha na empresa e conhece o negócio, utiliza seus sistemas e opera muitas vezes seus processos.
 
-Exemplo prático
+## Exemplo prático
 
-Linguagem Ubíqua
+**Linguagem Ubíqua**
 A ideia principal é você fazer a ligação da Linguagem Ubíqua entre os Experts no Negócio e a equipe desenvolvimento. Quando eles conseguem definir quais são os termos que eles mais irão utilizar, essa extração fará toda a diferença no processo de desenvolvimento e comunicação na aplicação. Quando utilizamos a Linguagem Ubíqua é muito importante que esteja tudo organizado e extraído.
 Iniciaremos trazendo um exemplo de glossário do projeto que iremos simular aqui. O grande ponto é que existem diversas maneiras de você criar esse glossário. Alguns criam um documento no docs, outros fazem uma planilha no excel, criam uma página na intranet, enfim, o importante é criar este documento que será utilizado na interação com o Domain Expert e até para codificar, evitando qualquer problema de comunicação.
 As palavras abaixo, isoladas, podem ter diferentes significados e até podemos utilizar alguns sinônimos. Por isso a importância da Linguagem Ubíqua, que coloca o preto no branco. Por isso a importância da Linguagem Ubíqua, que coloca o preto no branco. A ideia é fazermos uma modelagem de uma mini ERP.
 
-Glossário 
-Contrato: É um documento formal assinado entre a Organização e seus clientes e/ou Fornecedores que estabelece regras de responsabilidades entre as partes para a execução dos serviços, sob condições previamente determinadas.
-Empresa: É uma organização que realiza atividades econômicas com finalidades comerciais, por meio da produção e venda de bens ou serviços.
-ERP: (Enterprise Resource Planning) É um conjunto de módulos e sistemas de informação integrados de Gestão Empresarial, que registram todos os processos de uma Organização.
-Gestão: Nada mais é que o gerenciamento ou administração, onde existe uma instituição, uma empresa, uma entidade social de pessoas ou um conjunto de dados a serem geridos ou administrados.
-Gestão da Informação: A Gestão da Informação é um processo que consiste nas atividades de busca, identificação, classificação, processamento, armazenamento e disseminação de informações.
-Nota Fiscal: É um documento oficial que registra as vendas da sua empresa. Sempre que você recebe algum pagamento, é preciso que você emita uma NF para o seu cliente.
-Usuário: São colaboradores que utilizam o sistema em suas atividades de trabalho.
-Vantagem Competitiva: Fatores, características ou qualidades, que possibilitam a uma empresa que supere seus concorrentes.
-Imposto: É o tributo cuja obrigação tem por fato gerador uma situação independente de qualquer atividade estatal específica, relativa ao contribuinte.
+## Glossário 
 
-Bounded Contexts
+#### Contrato: É um documento formal assinado entre a Organização e seus clientes e/ou Fornecedores que estabelece regras de responsabilidades entre as partes para a execução dos serviços, sob condições previamente determinadas.
+#### Empresa: É uma organização que realiza atividades econômicas com finalidades comerciais, por meio da produção e venda de bens ou serviços.
+#### ERP: (Enterprise Resource Planning) É um conjunto de módulos e sistemas de informação integrados de Gestão Empresarial, que registram todos os processos de uma Organização.
+#### Gestão: Nada mais é que o gerenciamento ou administração, onde existe uma instituição, uma empresa, uma entidade social de pessoas ou um conjunto de dados a serem geridos ou administrados.
+#### Gestão da Informação:** A Gestão da Informação é um processo que consiste nas atividades de busca, identificação, classificação, processamento, armazenamento e disseminação de informações.
+#### Nota Fiscal: É um documento oficial que registra as vendas da sua empresa. Sempre que você recebe algum pagamento, é preciso que você emita uma NF para o seu cliente.
+#### Usuário: São colaboradores que utilizam o sistema em suas atividades de trabalho.
+Vantagem Competitiva: Fatores, características ou qualidades, que possibilitam a uma empresa que supere seus concorrentes.
+#### Imposto: É o tributo cuja obrigação tem por fato gerador uma situação independente de qualquer atividade estatal específica, relativa ao contribuinte.
+
+## Bounded Contexts
 
 	Os Bounded Contexts ou contextos delimitados. Cada contexto possui suas responsabilidades claramente definidas que por sua vez pode ter sua própria linguagem Ubíqua. A utilização de histórias e levantamento do escopo do projeto com o Domain Expert auxilia no processo de delimitação de contexto.
-•	Cria uma conta para acessar o sistema
-•	Faz o login
-•	Seleciona o plano e realiza a assinatura
-•	Cria um cadastro da empresa
-•	Cria um perfil de acesso de usuário 
-•	Navega pelos produtos ou serviços da empresa
-•	Cria uma nota fiscal
-•	Finaliza a venda
-•	Emite os impostos
 
-Modelagem Estratégica
+* Cria uma conta para acessar o sistema
+* Faz o login
+* Seleciona o plano e realiza a assinatura
+* Cria um cadastro da empresa
+* Cria um perfil de acesso de usuário 
+* Navega pelos produtos ou serviços da empresa
+* Cria uma nota fiscal
+* Finaliza a venda
+* Emite os impostos
+
+## Modelagem Estratégica
 
 A Modelagem Estratégica é a definição dos contextos que utilizaremos no sistema.
  
@@ -66,20 +67,19 @@ O core principal de um ERP é a compra de insumos, a venda (produto/serviço), a
 Temos áreas genéricas, onde podemos compartilhar com outros serviços, terceirizar através de integração. Nela temos a logística, pagamento (gateways), pedido interno (site/aplicativo), pedido externo (marketplace), cliente podendo compartilhar os cadastros para não haver várias redundâncias.
 Por último ficou com uma parte mais técnica, onde acaba fazendo o monitoramento dos serviços e centralização, uma parte mais reativa da TI, muito usado no conceito cloud, para aumento ou redução de carga de trabalho e alertas de limites, para não haver colapsos nos serviços e garantir disponibilidade.
 
-Context Map
+## Context Map
  
 
 Observando o Context Map que organizamos, concluímos que o DDD é uma questão de relacionamento e de entendimento de linguagem ubíqua, assim como o funcionamento dos contextos e seus relacionamentos.
 
-Arquitetura Contextual
+## Arquitetura Contextual
 A partir do momento que temos o Context Map definido, podemos avançar para a arquitetura, que já é uma forma mais técnica de entendimento.
  
 
 É importante observar que começa ficar mais claro a forma que estamos arquitetando a aplicação. Qualquer pessoa que visualizar, terá uma visão macro do sistema e saberá como cada contexto será tratado.
 Depois de ter entendido a linguagem ubíqua, a delimitação dos contextos, ter tido um exemplo de mapa de contexto e a arquitetura contextual da aplicação, começaremos a falar sobre os pontos de implementação. Vale ressaltar que muitas pessoas começam a trabalhar com DDD desse passo em diante, ignorando todos os passos anteriores, o que não é correto.
 
-Clean Architecture / Clean Code | “VISÃO SOFTWARE”
-(Robert Cecil Martin)
+## Clean Architecture / Clean Code | “VISÃO SOFTWARE” (Robert Cecil Martin)
 
 A Clean Architecture foi criada por Robert C. Martin e promovida em seu livro Clean Architecture: A Craftsman’s Guide to Software Structure. Assim como outras filosofias de design de software, a Clean Architecture tenta fornecer uma metodologia a ser usado na codificação, a fim de facilitar o desenvolvimento códigos, permitir uma melhor manutenção, atualização e menos dependências. Um objetivo importante é organizar o código de forma que encapsule a lógica de negócios, mas mantenha-o separado do mecanismo de entrega.
 As vantagens de utilizar uma arquitetura em camadas são muitas, porém podemos pontuar algumas:
