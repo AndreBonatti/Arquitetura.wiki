@@ -134,7 +134,7 @@ Em nosso caso, ele inverterá precisamente a ordem de fluxo, assegurando que, ai
 No final, este seria o nosso fluxo correto:
 Left side -> Center <- Ioc- Right side
 
-Arquitetura orientada a serviço “VISÃO SOLUÇÃO”
+## Arquitetura orientada a serviço “VISÃO SOLUÇÃO”
 
 Arquitetura orientada a serviços (SOA) é um tipo de design de software que torna os componentes reutilizáveis usando interfaces de serviços com uma linguagem de comunicação comum em uma rede. Um serviço é uma unidade ou conjunto de funcionalidades de software independente, que foi desenvolvido para concluir uma tarefa específica, como recuperar determinadas informações ou executar uma operação. Ele contém as integrações de dados e o código necessários para executar uma função de negócios completa. Esses serviços podem ser acessados remotamente e é possível interagir com eles e atualizá-los de maneira independente.
 Em outras palavras, a SOA integra os componentes de software que foram implantados e são mantidos separadamente, permitindo que eles se comuniquem e trabalhem juntos para formar aplicações que funcionam em sistemas diferentes.
@@ -147,7 +147,7 @@ Vantagens em comparação com a abordagem monolítica
 * Maior confiabilidade: por ser mais fácil fazer o debug de serviços menores do que um grande código, a SOA permite criar aplicações mais confiáveis.
 * Maior disponibilidade: os recursos da SOA estão disponíveis para todos.
 
-Funções da SOA
+**Funções da SOA**
 A base de uma arquitetura orientada a serviço é constituída de três funções:
 * Provedor de serviços, um provedor de serviços cria serviços web e os oferece para um registro de serviços. Ele é responsável pelos termos de uso desse serviço.
 * Broker ou registro de serviços, um broker de serviços ou registro de serviços é responsável por oferecer informações solicitadas sobre o serviço. O broker pode ser público ou privado.
@@ -157,7 +157,7 @@ A base de uma arquitetura orientada a serviço é constituída de três funçõe
 
  
 
-Arquiteturas orientadas a serviços x microsserviços
+**Arquiteturas orientadas a serviços x microsserviços**
 O conceito de serviços introduzido pela SOA agora é um aspecto central da cloud computing e da virtualização modernas, sendo aplicado a elementos como o middleware e os microsserviços.
 Devido às similaridades entre ambos, muitas vezes as pessoas acham que SOA e arquitetura de microsserviços são a mesma coisa. A principal característica que os diferencia é o escopo: a SOA é uma abordagem de arquitetura adotada pela empresa como um todo, enquanto os microsserviços são uma estratégia de implementação da equipe de desenvolvimento para cada aplicação.
 A comunicação entre os componentes também é diferente. A SOA usa ESB, enquanto os microsserviços comunicam-se uns com os outros de maneira stateless, por meio de APIs independentes de linguagem. Devido a esse aspecto das APIs nos microsserviços, as equipes de desenvolvimento também podem escolher as ferramentas com que preferem trabalhar. Assim, os microsserviços são mais tolerantes e flexíveis.
@@ -166,7 +166,7 @@ Os usuários interagem com o software por meio de um navegador da web no computa
 
  
 
-Arquitetura orientada a eventos “VISÃO SOLUÇÃO”
+## Arquitetura orientada a eventos “VISÃO SOLUÇÃO”
 
 A arquitetura orientada a eventos é um modelo de arquitetura de software para o design de aplicações. Em um sistema orientado a eventos, os componentes de captura, comunicação, processamento e persistência de eventos formam a estrutura básica da solução. Isso é diferente do modelo tradicional orientado a solicitações.
 Vários designs de aplicações modernos são direcionados para eventos, como os frameworks de mecanismo do cliente, que devem utilizar dados do cliente em tempo real. É possível criar aplicações orientadas a eventos em qualquer linguagem porque esse tipo de arquitetura é uma abordagem de programação. Com a arquitetura orientada a eventos, você usa uma quantidade mínima de acoplamentos, o que a torna uma boa opção para arquiteturas de aplicações distribuídas modernas.
