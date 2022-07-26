@@ -204,4 +204,26 @@ Ao adotar uma arquitetura orientada a eventos, as organizações conquistam um s
 À medida que ocorrem, os eventos são capturados em origens como redes, aplicações e dispositivos de Internet das Coisas (IoT). Isso permite que produtores e consumidores de eventos compartilhem informações sobre status e resposta em tempo real. 
 As organizações podem agregar a arquitetura orientada a eventos aos seus sistemas e aplicações para aprimorar a escalabilidade e a capacidade de resposta, além de acessar os dados e o contexto necessários para um processo de tomada de decisões empresariais mais eficiente.
 
+
+## Fontes de referencia
+
+https://medium.com/beelabacademy/domain-driven-design-vs-arquitetura-em-camadas-d01455698ec5
+
+https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html
+
+https://medium.com/luizalabs/descomplicando-a-clean-architecture-cf4dfc4a1ac6
+
+https://engsoftmoderna.info/artigos/arquitetura-hexagonal.html#:~:text=Uma%20Arquitetura%20Hexagonal%20divide%20as,tais%20como%20bancos%20de%20dados).
+
+https://br.sensedia.com/post/use-of-the-hexagonal-architecture-pattern
+
+https://www.redhat.com/pt-br/topics/integration/what-is-event-driven-
+architecture#:~:text=A%20arquitetura%20orientada%20a%20eventos,a%20estrutura%20b%C3%A1sica%20da%20solu%C3%A7%C3%A3o.
+
+https://alexribeiro.com.br/eda-arquitetura-orientada-a-eventos-ff197b2b429c
+
+https://www.redhat.com/pt-br/topics/cloud-native-apps/what-is-service-oriented-architecture
+
+https://www.linkedin.com/pulse/o-que-%C3%A9-arquitetura-orientada-servi%C3%A7os-soa-gil-belei/?originalSubdomain=pt
+
  
