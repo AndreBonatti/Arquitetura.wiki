@@ -33,18 +33,26 @@ As palavras abaixo, isoladas, podem ter diferentes significados e até podemos u
 ## Glossário 
 
 **Contrato**: É um documento formal assinado entre a Organização e seus clientes e/ou Fornecedores que estabelece regras de responsabilidades entre as partes para a execução dos serviços, sob condições previamente determinadas.
+
 **Empresa**: É uma organização que realiza atividades econômicas com finalidades comerciais, por meio da produção e venda de bens ou serviços.
+
 **ERP**: (Enterprise Resource Planning) É um conjunto de módulos e sistemas de informação integrados de Gestão Empresarial, que registram todos os processos de uma Organização.
+
 **Gestão**: Nada mais é que o gerenciamento ou administração, onde existe uma instituição, uma empresa, uma entidade social de pessoas ou um conjunto de dados a serem geridos ou administrados.
+
 **Gestão da Informação**: A Gestão da Informação é um processo que consiste nas atividades de busca, identificação, classificação, processamento, armazenamento e disseminação de informações.
+
 **Nota Fiscal**: É um documento oficial que registra as vendas da sua empresa. Sempre que você recebe algum pagamento, é preciso que você emita uma NF para o seu cliente.
+
 **Usuário**: São colaboradores que utilizam o sistema em suas atividades de trabalho.
-Vantagem Competitiva: Fatores, características ou qualidades, que possibilitam a uma empresa que supere seus concorrentes.
+
+**Vantagem Competitiva**: Fatores, características ou qualidades, que possibilitam a uma empresa que supere seus concorrentes.
+
 **Imposto**: É o tributo cuja obrigação tem por fato gerador uma situação independente de qualquer atividade estatal específica, relativa ao contribuinte.
 
 **Bounded Contexts**
 
-	Os Bounded Contexts ou contextos delimitados. Cada contexto possui suas responsabilidades claramente definidas que por sua vez pode ter sua própria linguagem Ubíqua. A utilização de histórias e levantamento do escopo do projeto com o Domain Expert auxilia no processo de delimitação de contexto.
+Os Bounded Contexts ou contextos delimitados. Cada contexto possui suas responsabilidades claramente definidas que por sua vez pode ter sua própria linguagem Ubíqua. A utilização de histórias e levantamento do escopo do projeto com o Domain Expert auxilia no processo de delimitação de contexto.
 
 * Cria uma conta para acessar o sistema
 * Faz o login
@@ -84,11 +92,14 @@ A Clean Architecture foi criada por Robert C. Martin e promovida em seu livro Cl
 As vantagens de utilizar uma arquitetura em camadas são muitas, porém podemos pontuar algumas:
 
 **Testável**. As regras de negócios podem ser testadas sem a interface do usuário, banco de dados, servidor ou qualquer outro elemento externo.
+
 **Independente da interface do usuário**. A interface do usuário pode mudar facilmente, sem alterar o restante do sistema. Uma UI da Web pode ser substituída por uma UI do console, por exemplo, sem alterar as regras de negócios.
+
 **Independente de banco de dados**. Você pode trocar o Oracle ou SQL Server, por Mongo, BigTable, CouchDB ou qualquer outro. Suas regras de negócios não estão vinculadas ao banco de dados.
+
 **Independente de qualquer agente externo**. Na verdade, suas regras de negócios simplesmente não sabem nada sobre o mundo exterior, não estão ligadas a nenhum Framework.
 
-## Descomplicando
+**Descomplicando**
 Uma solução arquitetural dessas se mostra muito eficiente, porém para cada bônus há um ônus, na prática a criação de um modelo estrutural desse porte mostra-se um trabalho e tanto no início, ainda mais com as aplicações se reduzindo cada vez mais a níveis de micro serviços. Também não podemos permitir que qualquer aplicação seja construída sem o mínimo de estrutura e respeito aos princípios do SOLID.
 
  
