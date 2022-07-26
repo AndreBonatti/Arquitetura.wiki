@@ -32,15 +32,15 @@ As palavras abaixo, isoladas, podem ter diferentes significados e até podemos u
 
 ## Glossário 
 
-#### Contrato: É um documento formal assinado entre a Organização e seus clientes e/ou Fornecedores que estabelece regras de responsabilidades entre as partes para a execução dos serviços, sob condições previamente determinadas.
-#### Empresa: É uma organização que realiza atividades econômicas com finalidades comerciais, por meio da produção e venda de bens ou serviços.
-#### ERP: (Enterprise Resource Planning) É um conjunto de módulos e sistemas de informação integrados de Gestão Empresarial, que registram todos os processos de uma Organização.
-#### Gestão: Nada mais é que o gerenciamento ou administração, onde existe uma instituição, uma empresa, uma entidade social de pessoas ou um conjunto de dados a serem geridos ou administrados.
-#### Gestão da Informação:** A Gestão da Informação é um processo que consiste nas atividades de busca, identificação, classificação, processamento, armazenamento e disseminação de informações.
-#### Nota Fiscal: É um documento oficial que registra as vendas da sua empresa. Sempre que você recebe algum pagamento, é preciso que você emita uma NF para o seu cliente.
-#### Usuário: São colaboradores que utilizam o sistema em suas atividades de trabalho.
+**Contrato**: É um documento formal assinado entre a Organização e seus clientes e/ou Fornecedores que estabelece regras de responsabilidades entre as partes para a execução dos serviços, sob condições previamente determinadas.
+**Empresa**: É uma organização que realiza atividades econômicas com finalidades comerciais, por meio da produção e venda de bens ou serviços.
+**ERP**: (Enterprise Resource Planning) É um conjunto de módulos e sistemas de informação integrados de Gestão Empresarial, que registram todos os processos de uma Organização.
+**Gestão**: Nada mais é que o gerenciamento ou administração, onde existe uma instituição, uma empresa, uma entidade social de pessoas ou um conjunto de dados a serem geridos ou administrados.
+**Gestão da Informação**: A Gestão da Informação é um processo que consiste nas atividades de busca, identificação, classificação, processamento, armazenamento e disseminação de informações.
+**Nota Fiscal**: É um documento oficial que registra as vendas da sua empresa. Sempre que você recebe algum pagamento, é preciso que você emita uma NF para o seu cliente.
+**Usuário**: São colaboradores que utilizam o sistema em suas atividades de trabalho.
 Vantagem Competitiva: Fatores, características ou qualidades, que possibilitam a uma empresa que supere seus concorrentes.
-#### Imposto: É o tributo cuja obrigação tem por fato gerador uma situação independente de qualquer atividade estatal específica, relativa ao contribuinte.
+**Imposto**: É o tributo cuja obrigação tem por fato gerador uma situação independente de qualquer atividade estatal específica, relativa ao contribuinte.
 
 ## Bounded Contexts
 
@@ -69,7 +69,6 @@ Por último ficou com uma parte mais técnica, onde acaba fazendo o monitorament
 
 ## Context Map
  
-
 Observando o Context Map que organizamos, concluímos que o DDD é uma questão de relacionamento e de entendimento de linguagem ubíqua, assim como o funcionamento dos contextos e seus relacionamentos.
 
 ## Arquitetura Contextual
@@ -84,12 +83,12 @@ Depois de ter entendido a linguagem ubíqua, a delimitação dos contextos, ter 
 A Clean Architecture foi criada por Robert C. Martin e promovida em seu livro Clean Architecture: A Craftsman’s Guide to Software Structure. Assim como outras filosofias de design de software, a Clean Architecture tenta fornecer uma metodologia a ser usado na codificação, a fim de facilitar o desenvolvimento códigos, permitir uma melhor manutenção, atualização e menos dependências. Um objetivo importante é organizar o código de forma que encapsule a lógica de negócios, mas mantenha-o separado do mecanismo de entrega.
 As vantagens de utilizar uma arquitetura em camadas são muitas, porém podemos pontuar algumas:
 
-•	Testável. As regras de negócios podem ser testadas sem a interface do usuário, banco de dados, servidor ou qualquer outro elemento externo.
-•	Independente da interface do usuário. A interface do usuário pode mudar facilmente, sem alterar o restante do sistema. Uma UI da Web pode ser substituída por uma UI do console, por exemplo, sem alterar as regras de negócios.
-•	Independente de banco de dados. Você pode trocar o Oracle ou SQL Server, por Mongo, BigTable, CouchDB ou qualquer outro. Suas regras de negócios não estão vinculadas ao banco de dados.
-•	Independente de qualquer agente externo. Na verdade, suas regras de negócios simplesmente não sabem nada sobre o mundo exterior, não estão ligadas a nenhum Framework.
+**Testável**. As regras de negócios podem ser testadas sem a interface do usuário, banco de dados, servidor ou qualquer outro elemento externo.
+**Independente da interface do usuário**. A interface do usuário pode mudar facilmente, sem alterar o restante do sistema. Uma UI da Web pode ser substituída por uma UI do console, por exemplo, sem alterar as regras de negócios.
+**Independente de banco de dados**. Você pode trocar o Oracle ou SQL Server, por Mongo, BigTable, CouchDB ou qualquer outro. Suas regras de negócios não estão vinculadas ao banco de dados.
+**Independente de qualquer agente externo**. Na verdade, suas regras de negócios simplesmente não sabem nada sobre o mundo exterior, não estão ligadas a nenhum Framework.
 
-Descomplicando
+## Descomplicando
 Uma solução arquitetural dessas se mostra muito eficiente, porém para cada bônus há um ônus, na prática a criação de um modelo estrutural desse porte mostra-se um trabalho e tanto no início, ainda mais com as aplicações se reduzindo cada vez mais a níveis de micro serviços. Também não podemos permitir que qualquer aplicação seja construída sem o mínimo de estrutura e respeito aos princípios do SOLID.
 
  
@@ -106,23 +105,22 @@ Hexagonal Architecture “VISÃO SOFTWARE”
 O conceito de Arquitetura Hexagonal foi proposto por Alistair Cockburn, em meados dos anos 90. Os objetivos de uma Arquitetura Hexagonal tem pontos parecidos com os de uma Arquitetura Limpa, a ideia é construir sistemas que favorecem reusabilidade de código, alta coesão, baixo acoplamento, independência de tecnologia e que são mais fáceis de serem testados.
 
 A arquitetura hexagonal é compartilhada em 3 partes:
-•	Centro do Hexágono
-•	Lado esquerdo do hexágono
-•	Lado direito do hexágono
+* Centro do Hexágono
+* Lado esquerdo do hexágono
+* Lado direito do hexágono
 
 Neste cenário, temos os atores que irão interagir com o centro do hexágono:
-•	O ator principal, que conduzirá uma ação;
-•	O ator secundário a ser liderado.
+* O ator principal, que conduzirá uma ação;
+* O ator secundário a ser liderado.
 
- 
 Nos atores primários de nossa aplicação temos os condutores da ação, que utilizarão os adaptadores primários, e isto "baterá" nas portas primárias. Assim, as portas secundárias e os adaptadores conduzirão a ação até o ator secundário no fluxo contínuo da aplicação.
 
 Inversão de Controle (IoC)
 
 Em um fluxo real, usando como exemplo o simples registro de dados, teríamos o seguinte:
-•	O lado esquerdo (o condutor) entrega as informações, usando um adaptador e através da porta principal, ao centro do hexágono (domínio).
-•	O centro do hexágono, então, recebe dados através da porta, depois os processa usando uma porta secundária e chama o lado direito.
-•	O lado direito (o conduzido) chama um banco de dados para registrá-los.
+* O lado esquerdo (o condutor) entrega as informações, usando um adaptador e através da porta principal, ao centro do hexágono (domínio).
+* O centro do hexágono, então, recebe dados através da porta, depois os processa usando uma porta secundária e chama o lado direito.
+* O lado direito (o conduzido) chama um banco de dados para registrá-los.
 
 No final, teríamos isto como o fluxo do Hexágono:
 Lado esquerdo -> Centro -> Lado direito
@@ -142,18 +140,18 @@ Arquitetura orientada a serviços (SOA) é um tipo de design de software que tor
 Em outras palavras, a SOA integra os componentes de software que foram implantados e são mantidos separadamente, permitindo que eles se comuniquem e trabalhem juntos para formar aplicações que funcionam em sistemas diferentes.
 
 Vantagens em comparação com a abordagem monolítica
-Time to market acelerado e maior flexibilidade: a reutilização de serviços faz com que seja mais fácil e rápido montar aplicações. Os desenvolvedores não precisam sempre começar do zero, como no caso das aplicações monolíticas.
-Uso de infraestrutura legada em novos mercados: com a SOA, é mais fácil para os desenvolvedores escalar ou ampliar o uso de uma funcionalidade para plataformas ou ambientes novos. Redução de custos resultante da maior agilidade e eficiência no desenvolvimento.
-•	Fácil manutenção: como todos os serviços são autossuficientes e independentes é possível modificá-los e atualizá-los conforme a necessidade, sem afetar os outros serviços.
-•	Escalabilidade: como a SOA permite executar serviços usando vários serviços, plataformas e linguagens de programação diferentes, há uma grande melhoria na escalabilidade. Além disso, a SOA usa um protocolo de comunicação padronizado, o que permite às empresas reduzir a interação entre clientes e serviços. Com a redução no nível de interação, é possível escalar aplicações com menos urgência e aborrecimentos.
-•	Maior confiabilidade: por ser mais fácil fazer o debug de serviços menores do que um grande código, a SOA permite criar aplicações mais confiáveis.
-•	Maior disponibilidade: os recursos da SOA estão disponíveis para todos.
+* Time to market acelerado e maior flexibilidade: a reutilização de serviços faz com que seja mais fácil e rápido montar aplicações. Os desenvolvedores não precisam sempre começar do zero, como no caso das aplicações monolíticas.
+* Uso de infraestrutura legada em novos mercados: com a SOA, é mais fácil para os desenvolvedores escalar ou ampliar o uso de uma funcionalidade para plataformas ou ambientes novos. Redução de custos resultante da maior agilidade e eficiência no desenvolvimento.
+* Fácil manutenção: como todos os serviços são autossuficientes e independentes é possível modificá-los e atualizá-los conforme a necessidade, sem afetar os outros serviços.
+* Escalabilidade: como a SOA permite executar serviços usando vários serviços, plataformas e linguagens de programação diferentes, há uma grande melhoria na escalabilidade. Além disso, a SOA usa um protocolo de comunicação padronizado, o que permite às empresas reduzir a interação entre clientes e serviços. Com a redução no nível de interação, é possível escalar aplicações com menos urgência e aborrecimentos.
+* Maior confiabilidade: por ser mais fácil fazer o debug de serviços menores do que um grande código, a SOA permite criar aplicações mais confiáveis.
+* Maior disponibilidade: os recursos da SOA estão disponíveis para todos.
 
 Funções da SOA
 A base de uma arquitetura orientada a serviço é constituída de três funções:
-•	Provedor de serviços, um provedor de serviços cria serviços web e os oferece para um registro de serviços. Ele é responsável pelos termos de uso desse serviço.
-•	Broker ou registro de serviços, um broker de serviços ou registro de serviços é responsável por oferecer informações solicitadas sobre o serviço. O broker pode ser público ou privado.
-•	Solicitante ou cliente de serviços, um solicitante de serviços encontra um serviço no broker ou no registro de serviços. Então, conecta-se ao provedor de serviços para recebê-lo.
+* Provedor de serviços, um provedor de serviços cria serviços web e os oferece para um registro de serviços. Ele é responsável pelos termos de uso desse serviço.
+* Broker ou registro de serviços, um broker de serviços ou registro de serviços é responsável por oferecer informações solicitadas sobre o serviço. O broker pode ser público ou privado.
+* Solicitante ou cliente de serviços, um solicitante de serviços encontra um serviço no broker ou no registro de serviços. Então, conecta-se ao provedor de serviços para recebê-lo.
 
  
 
@@ -185,9 +183,9 @@ Modelo de transmissão de eventos
 No modelo de transmissão, os eventos são gravados em um log. Os consumidores não precisam se inscrever em uma transmissão de evento. Na verdade, eles podem ler a partir de qualquer parte da transmissão e ingressar nela a qualquer momento. 
 
 Há alguns tipos de transmissão de eventos:
-•	Processamento do fluxo do evento: usa uma plataforma de transmissão, como o Apache Kafka, para ingerir e processar eventos ou transformar seu fluxo. Esse método pode ser usado para detectar padrões significativos em fluxos de eventos.
-•	Processamento de evento simples: é quando um evento aciona imediatamente uma ação no consumidor.
-•	Processamento de evento complexo: requer que um consumidor processe uma série de eventos para detectar padrões.
+* Processamento do fluxo do evento: usa uma plataforma de transmissão, como o Apache Kafka, para ingerir e processar eventos ou transformar seu fluxo. Esse método pode ser usado para detectar padrões significativos em fluxos de eventos.
+* Processamento de evento simples: é quando um evento aciona imediatamente uma ação no consumidor.
+* Processamento de evento complexo: requer que um consumidor processe uma série de eventos para detectar padrões.
 
 Benefícios da arquitetura orientada a eventos
 Ao adotar uma arquitetura orientada a eventos, as organizações conquistam um sistema flexível capaz de se adaptar a mudanças e tomar decisões em tempo real. Ser capaz de reconhecer situações em tempo real significa que a tomada de decisões de negócios, seja esse processo manual ou automatizado, é feita usando todos os dados disponíveis que reflitam o estado atual dos sistemas. 
