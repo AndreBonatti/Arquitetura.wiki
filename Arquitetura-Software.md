@@ -114,11 +114,15 @@ As vantagens de utilizar uma arquitetura em camadas são muitas, porém podemos 
 **Descomplicando**
 Uma solução arquitetural dessas se mostra muito eficiente, porém para cada bônus há um ônus, na prática a criação de um modelo estrutural desse porte mostra-se um trabalho e tanto no início, ainda mais com as aplicações se reduzindo cada vez mais a níveis de micro serviços. Também não podemos permitir que qualquer aplicação seja construída sem o mínimo de estrutura e respeito aos princípios do SOLID.
 
- 
+<br /><br />
+![image](https://user-images.githubusercontent.com/20371636/181245233-e0a6d3e4-53fc-491d-bc8b-1641a809488c.png)
+<br /><br />
 
 Modelo design comum pastas utilizados por desenvolvedores.
 
- 
+<br /><br />
+![image](https://user-images.githubusercontent.com/20371636/181245256-904ac47c-0360-463d-b5c4-ea94137bdad6.png)
+<br /><br /> 
 
 Custos grandes de acoplamento, onde a lógica de business pode estar em várias partes do código se tornando de difícil legibilidade e alto custo de manutenibilidade.
 
@@ -134,6 +138,10 @@ A arquitetura hexagonal é compartilhada em 3 partes:
 Neste cenário, temos os atores que irão interagir com o centro do hexágono:
 * O ator principal, que conduzirá uma ação;
 * O ator secundário a ser liderado.
+
+<br /><br /> 
+![image](https://user-images.githubusercontent.com/20371636/181245358-15b1c6b7-5d58-41f1-aa70-0a3af1aa11e3.png)
+<br /><br /> 
 
 Nos atores primários de nossa aplicação temos os condutores da ação, que utilizarão os adaptadores primários, e isto "baterá" nas portas primárias. Assim, as portas secundárias e os adaptadores conduzirão a ação até o ator secundário no fluxo contínuo da aplicação.
 
