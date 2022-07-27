@@ -221,9 +221,56 @@ ages.forEach((name, age) -> System.out.println("Seu nome é : " + name + ", sua 
 
 ### Predicate - (Predicado e BiPredicado)
 
+A interface funcional Predicate é uma especialização de uma Function que recebe um valor genérico e retorna um booleano. Um caso de uso típico do lambda de predicado é filtrar uma coleção de valores:
+
+> public interface Predicate < T > { … }
+
+```java
+
+List<Integer> list = Arrays.asList(1, 2, 3, 4, 5, 6, 7, 8, 9, 10);
+
+List<Integer> collect = list.stream().filter(x -> x > 5).collect(Collectors.toList());
+
+System.out.println(collect);
+
+```
+
+> public interface BiPredicate <T,U> { … }
+
+```java
+
+ BiPredicate<String, Integer> filter = (x, y) -> {
+            return x.length() == y;
+        };
+
+        boolean result = filter.test("javascript", 6);
+        System.out.println(result);
+
+        boolean result2 = filter.test("java", 4);
+        System.out.println(result2); 
+
+```
+
 ### UnaryOperator e BinaryOperator
 
 
+> public interface UnaryOperator < T > extends Function <T, T> { … }
 
+```java
+UnaryOperator<Integer> multiplicar = x -> x * 2;
+UnaryOperator<Integer> somar = x -> x + 2;
+
+System.out.println(multiplicar.apply(5));
+System.out.println(somar.apply(5));
+```
+
+> public interface BinaryOperator < T > extends Function <T, T, T>{ … }
+
+
+```java
+BinaryOperator<Integer> somar = (n1, n2) -> n1 + n2;
+
+System.out.println(somar.apply(3, 4));
+```
 
 ***
