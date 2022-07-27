@@ -232,7 +232,7 @@ As organizações podem agregar a arquitetura orientada a eventos aos seus siste
 ![image](https://user-images.githubusercontent.com/20371636/181239281-af14d8da-64bf-4cbe-8b17-c30920bddf9d.png)
 <br /><br />
 
-## Fontes de referencia
+## Fontes de referência
 
 https://medium.com/beelabacademy/domain-driven-design-vs-arquitetura-em-camadas-d01455698ec5
 
