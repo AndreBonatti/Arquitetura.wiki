@@ -70,6 +70,9 @@ Os Bounded Contexts ou contextos delimitados. Cada contexto possui suas responsa
 
 A Modelagem Estratégica é a definição dos contextos que utilizaremos no sistema.
  
+<br /><br />
+![image](https://user-images.githubusercontent.com/20371636/181244945-eb9fdd5b-7dff-48e1-ac80-8decb6816d03.png)
+<br /><br />
 
 Os itens acima são contextos delimitados, que têm as suas regras, suas operações e muitas vezes a sua própria Linguagem Ubíqua. Perceba que os itens estão separados por cor e estão relacionados.
 Autenticação e Autorização nos sistemas é a garantia de segurança entre todos os sistemas inclusiva de infraestrutura, então todos os sistemas periféricos acabam passando nele para funcionar corretamente.
@@ -79,11 +82,18 @@ Por último ficou com uma parte mais técnica, onde acaba fazendo o monitorament
 
 **Context Map**
  
+<br /><br />
+![image](https://user-images.githubusercontent.com/20371636/181244991-b76e36da-ab2f-424e-b010-f40feab3db6f.png)
+<br /><br />
+
 Observando o Context Map que organizamos, concluímos que o DDD é uma questão de relacionamento e de entendimento de linguagem ubíqua, assim como o funcionamento dos contextos e seus relacionamentos.
 
 **Arquitetura Contextual**
 A partir do momento que temos o Context Map definido, podemos avançar para a arquitetura, que já é uma forma mais técnica de entendimento.
  
+<br /><br />
+![image](https://user-images.githubusercontent.com/20371636/181245022-7f5991a3-0910-41fd-8a95-e118e99f03bd.png)
+<br /><br />
 
 É importante observar que começa ficar mais claro a forma que estamos arquitetando a aplicação. Qualquer pessoa que visualizar, terá uma visão macro do sistema e saberá como cada contexto será tratado.
 Depois de ter entendido a linguagem ubíqua, a delimitação dos contextos, ter tido um exemplo de mapa de contexto e a arquitetura contextual da aplicação, começaremos a falar sobre os pontos de implementação. Vale ressaltar que muitas pessoas começam a trabalhar com DDD desse passo em diante, ignorando todos os passos anteriores, o que não é correto.
