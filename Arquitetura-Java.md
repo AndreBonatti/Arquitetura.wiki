@@ -151,7 +151,59 @@ public class StringBuilderTest {
 
 ```
 
-## `CONCEITO STREAMS`
-Conceito do paradigma funcional, foi adotado a partir do java 8, com o intuito de deixar a linguagem mais dinâmica e menos verbosa. Para essa abordagem foi criado o conceito de interface funcional no java, onde uma interface tem apenas uma assinatura e vincula isso a um método único que pode ser encadeado.
+## `CONCEITO INTERFACE FUNCIONAL / STREAMS`
+
+Conceito do paradigma funcional, foi adotado a partir do java 8 com o intuito de deixar a linguagem Java mais dinâmica e menos verbosa. Para essa abordagem foi criado o conceito de interface funcional no java, onde uma interface tem apenas uma assinatura e vincula isso a um método único que pode ser encadeado.
+
+o que é Inteface Funcional
+São todas as interfaces que possuem um método à ser implementados, ou em outras palavras, um método abstrato. Isso quer dizer que várias interfaces que já existiam e que atendiam a essa premissa, automaticamente se tornaram interfaces funcionais. 
+
+> @FunctionalInterface
+> Por que existe uma anotação para isso? Essa anotação existe para que o desenvolvedor possa forçar um erro de compilação, caso a interface não atenda os > requisitos de uma Functional Interface.
+
+As principais Interfaces Funcionais apresentadas no JDK são:
+
+### Function - (Função e BiFunção)
+
+O caso mais simples e geral de um lambda é uma interface funcional com um método que recebe um valor e retorna outro. Esta função de um único argumento é representada pela interface Function , que é parametrizada pelos tipos de seu argumento e um valor de retorno.
+
+> public interface Function<T, R> { … }
+
+```java
+
+List<Integer> numbers = Arrays.asList(1, 2, 3, 4, 5);
+        
+numbers.stream()
+                .map(number -> number.doubleValue())
+                .forEach(System.out::println);
+
+
+```
+
+### Supplier - (Fornecedor)
+
+A interface funcional Supplier é outra especialização de Function que não aceita argumentos. É normalmente usado para gera valores de forma lazy. Por exemplo, vamos receber valor da data atual e armazenar chamar o get() para retornar o objeto definido.
+
+> public interface Supplier<T> { … }
+
+```java
+
+Supplier<LocalDate> supplierLocalDate = () -> LocalDate.now();
+
+System.out.println(supplierLocalDate.get());
+
+```
+
+Consumer - (Consumidor e BiConsumidor)
+
+
+> public interface Consumer<T> { … }
+
+Predicate - (Predicado e BiPredicado)
+
+UnaryOperator e BinaryOperator
+
+
+
 
 ***
