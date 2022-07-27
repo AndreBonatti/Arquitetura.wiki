@@ -25,7 +25,7 @@
 
 ## `CONCEITO STREAMS`
 
-## `CONCEITO SRING, STRINGBUFFER E sTRINGBUILDER`
+## `CONCEITO SRING, STRINGBUFFER E STRINGBUILDER`
 ![](https://github.com/AndreBonatti/Arquitetura/blob/main/images/JVM_2.png)
 
 ***
