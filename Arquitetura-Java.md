@@ -159,7 +159,7 @@ o que é Inteface Funcional
 São todas as interfaces que possuem um método à ser implementados, ou em outras palavras, um método abstrato. Isso quer dizer que várias interfaces que já existiam e que atendiam a essa premissa, automaticamente se tornaram interfaces funcionais. 
 
 > @FunctionalInterface<br />
-> Por que existe uma anotação para isso? Essa anotação existe para que o desenvolvedor possa forçar um erro de compilação, caso a interface não atenda os > requisitos de uma Functional Interface.
+> Por que existe uma anotação para isso? Essa anotação existe para que o desenvolvedor possa forçar um erro de compilação, caso a interface não atenda os requisitos de uma Functional Interface.
 
 As principais Interfaces Funcionais apresentadas no JDK são:
 
