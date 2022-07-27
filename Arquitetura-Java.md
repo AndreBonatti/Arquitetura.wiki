@@ -184,7 +184,7 @@ numbers.stream()
 
 A interface funcional Supplier é outra especialização de Function que não aceita argumentos. É normalmente usado para gera valores de forma lazy. Por exemplo, vamos receber valor da data atual e armazenar chamar o get() para retornar o objeto definido.
 
-> public interface Supplier <T> { … }
+> public interface Supplier < T > { … }
 
 ```java
 
@@ -197,7 +197,7 @@ System.out.println(supplierLocalDate.get());
 ### Consumer - (Consumidor e BiConsumidor)
 
 
-> public interface Consumer <T> { … }
+> public interface Consumer < T > { … }
 
 ### Predicate - (Predicado e BiPredicado)
 
