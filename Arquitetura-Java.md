@@ -153,12 +153,12 @@ public class StringBuilderTest {
 
 ## `CONCEITO INTERFACE FUNCIONAL / STREAMS`
 
-Conceito do paradigma funcional, foi adotado a partir do java 8 com o intuito de deixar a linguagem Java mais dinâmica e menos verbosa. Para essa abordagem foi criado o conceito de interface funcional no java, onde uma interface tem apenas uma assinatura e vincula isso a um método único que pode ser encadeado.
+O paradigma funcional, foi adotado a partir do java 8 com o intuito de deixar a linguagem Java mais dinâmica e menos verbosa. Para essa abordagem foi criado o conceito de interface funcional no java, onde uma interface tem apenas uma assinatura e vincula isso a um método único que pode ser encadeado.
 
 o que é Inteface Funcional
 São todas as interfaces que possuem um método à ser implementados, ou em outras palavras, um método abstrato. Isso quer dizer que várias interfaces que já existiam e que atendiam a essa premissa, automaticamente se tornaram interfaces funcionais. 
 
-> @FunctionalInterface
+> @FunctionalInterface<br />
 > Por que existe uma anotação para isso? Essa anotação existe para que o desenvolvedor possa forçar um erro de compilação, caso a interface não atenda os > requisitos de uma Functional Interface.
 
 As principais Interfaces Funcionais apresentadas no JDK são:
