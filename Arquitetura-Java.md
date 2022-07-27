@@ -60,7 +60,7 @@ public class StringTest {
 
 A diferença para String que o StringBuffer pode ser mutável o valor, assim consumindo menos memória.
 O StringBuffer utiliza o conceito de thread safe, no caso abaixo simulamos o conceito utilizando o synchronized no método, ele garante que apenas um faça acesso por vez ao recurso, criando uma fila virtual (FIFO - first in first out), garantido a integridade do dado.
-Era o padrão em Collections até o Java 7, mas devido ao overhead e utilização de Streams e conceito sistemas distribuídos com baixo acoplamento dos dados (NOSQL e BI), essa abordagem está cada vez menos sendo utilizado.
+Era o padrão em Collections até o Java 7, mas devido ao overhead (criação da fila e empilhamento de memória) e utilização de Streams e conceito sistemas distribuídos com baixo acoplamento dos dados (NOSQL e BI), essa abordagem está cada vez menos sendo utilizado.
 
 ```java
 
