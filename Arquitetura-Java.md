@@ -256,6 +256,8 @@ System.out.println(collect);
 
 > public interface UnaryOperator < T > extends Function <T, T> { … }
 
+As interfaces Operator são casos especiais de uma função que recebe e retorna o mesmo tipo de valor. A interface UnaryOperator recebe um único argumento. 
+
 ```java
 UnaryOperator<Integer> multiplicar = x -> x * 2;
 UnaryOperator<Integer> somar = x -> x + 2;
@@ -264,13 +266,17 @@ System.out.println(multiplicar.apply(5));
 System.out.println(somar.apply(5));
 ```
 
+Um dos casos de uso mais interessantes de um BinaryOperator é uma operação de redução. Suponha que queremos agregar uma coleção de inteiros em uma soma de todos os valores.
+
 > public interface BinaryOperator < T > extends Function <T, T, T>{ … }
 
-
 ```java
-BinaryOperator<Integer> somar = (n1, n2) -> n1 + n2;
 
+// Utilização simples
+BinaryOperator<Integer> somar = (n1, n2) -> n1 + n2;
 System.out.println(somar.apply(3, 4));
 ```
+
+Especializações de UnaryOperator e BinaryOperator que podem ser usadas com valores primitivos, como DoubleUnaryOperator , IntUnaryOperator , LongUnaryOperator , DoubleBinaryOperator , IntBinaryOperator e LongBinaryOperator.
 
 ***
