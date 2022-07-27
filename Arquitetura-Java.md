@@ -23,9 +23,49 @@
 
 ## `CONCEITO ORIENTAÇÃO OBJETO`
 
-## `CONCEITO STREAMS`
 
 ## `CONCEITO SRING, STRINGBUFFER E STRINGBUILDER`
+
+### `String`
+
+Conceito imutável, não há sobreescrita da variável para garantir que, não há acesso através de nenhum método, assim garantindo integridade do valor armazenado.
+
+```java
+
+public class StringTest {
+
+    private char[] array;
+
+    public StringTest(char[] param) {
+        this.array = param;
+    }
+
+    @Override
+    public String toString() {
+        return String.valueOf(array);
+    }
+
+    public static void main(String[] args) {
+        char[] charArray = {'r', 's', 't', 'u', 'v'};
+        StringTest test = new StringTest(charArray);
+        System.out.printf("Resultado :  %s", test);
+    }
+}
+
+
+```
+
+
+### `StringBuffer`
+
+### `StringBuilder`
+
+
 ![](https://github.com/AndreBonatti/Arquitetura/blob/main/images/JVM_2.png)
+
+
+
+## `CONCEITO STREAMS`
+Conceito do paradigma funcional, foi adotado a partir do java 8, com o intuito de deixar a linguagem mais dinâmica e menos verbosa. Para essa abordagem foi criado o conceito de interface funcional no java, onde uma interface tem apenas uma assinatura e vincula isso a um método único que pode ser encadeado.
 
 ***
