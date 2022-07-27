@@ -8,10 +8,14 @@
 
 <br /><br /><br />
 
-![image](https://user-images.githubusercontent.com/20371636/181387928-77ed5e73-2b99-4cba-862d-2cf8f7ab8cea.png)
+![image](https://user-images.githubusercontent.com/20371636/181388009-e26a9b79-e66b-4e76-a394-329c9e84e29b.png)
+
 
 <br /><br /><br />
 
 ![](https://github.com/AndreBonatti/Arquitetura/blob/main/images/Arquitetura_2.png)
 
 <br /><br /><br />
+
+![image](https://user-images.githubusercontent.com/20371636/181388110-2a9da22b-7f37-4b06-bc7c-bfeb03e932e4.png)
+
