@@ -196,8 +196,28 @@ System.out.println(supplierLocalDate.get());
 
 ### Consumer - (Consumidor e BiConsumidor)
 
+O Consumer aceita um argumento genérico e não retorna nada. É uma função que representa efeitos colaterais. O lambda passado para o método List.forEach implementa a interface funcional Consumer :
 
 > public interface Consumer< T > { … }
+
+```java
+
+List<Integer> numbers = Arrays.asList(1, 2, 3, 4, 5);
+numbers.forEach(number -> System.out.println("Numero: "+ number) );
+
+```
+> public interface BiConsumer<T,U> { … }
+
+```java
+
+Map<String, Integer> ages = new HashMap<>();
+ages.put("Pedro", 25);
+ages.put("Joao", 24);
+ages.put("Samuel", 30);
+
+ages.forEach((name, age) -> System.out.println("Seu nome é : " + name + ", sua idade: " + age));
+
+```
 
 ### Predicate - (Predicado e BiPredicado)
 
