@@ -117,10 +117,39 @@ public class StringBufferTest {
 
 ### `StringBuilder`
 
+O StringBuilder tem um semelhante ao StringBuffer, a maior diferença fica que o ele não garante a integridade dos dado num ambiente de alta concorrência. Com isso torna muito mais performático que o StringBuffer, mas tem que tomar cuidado o compartilhamento de recurso em sistema distribuídos.<br />
+Pelos novos padrões de programação clouds, a centralização fica em camada de serviço, é uma boa prática utilizar o conceito em forma isolado como funções lambdas onde o recurso só usado dentro de um método ou uma chamada com recurso desacoplado.<br />
 
-![](https://github.com/AndreBonatti/Arquitetura/blob/main/images/JVM_2.png)
+```java
 
+public class StringBuilderTest {
 
+    private Character[] buffer = new Character[32];
+
+    public String getBuffer() {
+        return Arrays.toString(buffer);
+    }
+
+    public boolean isValue() { return (size() > 0) ? true : false; }
+
+    private int size() {
+        int count = 0;
+        for (int i = 0; i < buffer.length; i++) {
+            if (buffer[i] instanceof Character) count++;
+            else return count;
+        }
+        return count;
+    }
+
+    public void simulationAppend(Character buffer) {
+        var size = size();
+        int index = (size == 0) ? 0 : size++;
+        this.buffer[index] = buffer;
+    }
+
+}
+
+```
 
 ## `CONCEITO STREAMS`
 Conceito do paradigma funcional, foi adotado a partir do java 8, com o intuito de deixar a linguagem mais dinâmica e menos verbosa. Para essa abordagem foi criado o conceito de interface funcional no java, onde uma interface tem apenas uma assinatura e vincula isso a um método único que pode ser encadeado.
