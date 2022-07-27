@@ -135,7 +135,7 @@ Em um fluxo real, usando como exemplo o simples registro de dados, teríamos o s
 * O lado direito (o conduzido) chama um banco de dados para registrá-los.
 
 No final, teríamos isto como o fluxo do Hexágono:
-Lado esquerdo -> Centro -> Lado direito
+`Lado esquerdo -> Centro -> Lado direito`
 
 Mas este cenário impacta os conceitos da Arquitetura Hexagonal, que é que o domínio deve ser isolado e responsável apenas pela regra de negócio, pois no exemplo acima, teria que ser responsável por chamar a entidade responsável pela gravação.
 
@@ -144,7 +144,7 @@ Inversão de Controle (IoC) é um padrão que defende o uso de instâncias de um
 Em nosso caso, ele inverterá precisamente a ordem de fluxo, assegurando que, ainda usando o exemplo, nosso banco de dados vá para nosso centro e não para o outro lado, deixando nosso domínio realmente isolado.
 
 No final, este seria o nosso fluxo correto:
-Left side -> Center <- Ioc- Right side
+`Left side -> Center <- Ioc- Right side`
 
 ## Arquitetura orientada a serviço “VISÃO SOLUÇÃO”
 
@@ -165,8 +165,11 @@ A base de uma arquitetura orientada a serviço é constituída de três funçõe
 * Broker ou registro de serviços, um broker de serviços ou registro de serviços é responsável por oferecer informações solicitadas sobre o serviço. O broker pode ser público ou privado.
 * Solicitante ou cliente de serviços, um solicitante de serviços encontra um serviço no broker ou no registro de serviços. Então, conecta-se ao provedor de serviços para recebê-lo.
 
- 
-
+<br /><br />
+![image](https://user-images.githubusercontent.com/20371636/181239708-c3b95159-3a36-4d0d-ac6d-199cec0fdf7d.png)
+<br /><br />
+![image](https://user-images.githubusercontent.com/20371636/181239654-7f59de62-3d81-4f37-9b69-caea978d7ea0.png)
+<br /><br />
  
 
 **Arquiteturas orientadas a serviços x microsserviços**
@@ -176,7 +179,10 @@ A comunicação entre os componentes também é diferente. A SOA usa ESB, enquan
 Às vezes, a SOA também é confundida com software como serviço. SaaS é uma forma de cloud computing que fornece aos usuários uma aplicação em nuvem com a infraestrutura de TI e plataformas subjacentes a ela. Serviços web na SOA podem ser oferecidos por provedores como aplicações SaaS. Geralmente, um provedor de serviços de nuvem, como a AWS, o Azure ou o IBM Cloud, gerencia o ambiente de nuvem que hospeda a aplicação SaaS.
 Os usuários interagem com o software por meio de um navegador da web no computador ou em dispositivos mobile. Eles também podem usar APIs, como REST ou SOAP, para conectar o software a outras funções.
 
- 
+<br /><br />
+![image](https://user-images.githubusercontent.com/20371636/181239451-30034855-315b-4b0d-8c41-8c1da5bde1b2.png)
+<br /><br />
+
 
 ## Arquitetura orientada a eventos “VISÃO SOLUÇÃO”
 
@@ -204,6 +210,9 @@ Ao adotar uma arquitetura orientada a eventos, as organizações conquistam um s
 À medida que ocorrem, os eventos são capturados em origens como redes, aplicações e dispositivos de Internet das Coisas (IoT). Isso permite que produtores e consumidores de eventos compartilhem informações sobre status e resposta em tempo real. 
 As organizações podem agregar a arquitetura orientada a eventos aos seus sistemas e aplicações para aprimorar a escalabilidade e a capacidade de resposta, além de acessar os dados e o contexto necessários para um processo de tomada de decisões empresariais mais eficiente.
 
+<br /><br />
+![image](https://user-images.githubusercontent.com/20371636/181239281-af14d8da-64bf-4cbe-8b17-c30920bddf9d.png)
+<br /><br />
 
 ## Fontes de referencia
 
