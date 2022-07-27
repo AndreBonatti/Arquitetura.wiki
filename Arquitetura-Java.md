@@ -58,6 +58,59 @@ public class StringTest {
 
 ### `StringBuffer`
 
+O StringBuffer utiliza o conceito de thread safe, no caso abaixo simulamos o conceito utilizando o synchronized no método, ele garante que apenas um faça acesso por vez ao recurso, criando uma fila virtual (FIFO - first in first out), garantido a integridade do dado.
+Era o padrão em Collections até o Java 7, mas devido ao overhead e utilização de Streams e conceito sistemas distribuídos com baixo acoplamento dos dados (NOSQL e BI), essa abordagem está cada vez menos sendo utilizado.
+
+```java
+
+public class StringBufferTest {
+
+    private Character[] buffer = new Character[32];
+
+    public synchronized String getBuffer() {
+        return Arrays.toString(buffer);
+    }
+
+    /**
+     *   Verificando por valor, não por alocação de memória(32)
+     */
+    private int size() {
+        int count = 0;
+        for (int i = 0; i < buffer.length; i++) {
+            if (buffer[i] instanceof Character) count++;
+            else return count;
+        }
+        return count;
+    }
+
+    public synchronized void simulationAppend(char buffer) {
+        var size = size();
+        int index = (size == 0) ? 0 : size++;
+        this.buffer[index] = buffer;
+    }
+
+    public static void main(String[] args) {
+
+        // simulação de um processo concorrente
+
+        StringBufferTest stringBufferTest = new StringBufferTest();
+
+        for (int i = 0; i < 5; i++) {
+
+            new Thread(() -> {
+                stringBufferTest.simulationAppend('o');
+                stringBufferTest.simulationAppend('l');
+                stringBufferTest.simulationAppend('a');
+                System.out.println(Thread.currentThread().getName() +
+                        " Result: " + stringBufferTest.getBuffer());
+            }).start();
+        }
+    }
+}
+
+
+```
+
 ### `StringBuilder`
 
 
