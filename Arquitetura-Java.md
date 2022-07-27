@@ -20,11 +20,12 @@
 > Z Garbage Collector (-XX:+UseZGC) - default java 11 [doc](https://wiki.openjdk.java.net/display/zgc/Main)<br/>
 <br/><br/>
 
-![](https://github.com/AndreBonatti/Arquitetura/blob/main/images/JVM_2.png)
-
 
 ## `CONCEITO ORIENTÇÃO OBJETO`
 
 ## `CONCEITO STREAMS`
+
+## `CONCEITO SRING, STRINGBUFFER E sTRINGBUILDER`
+![](https://github.com/AndreBonatti/Arquitetura/blob/main/images/JVM_2.png)
 
 ***
