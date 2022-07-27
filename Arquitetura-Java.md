@@ -194,14 +194,14 @@ System.out.println(supplierLocalDate.get());
 
 ```
 
-Consumer - (Consumidor e BiConsumidor)
+### Consumer - (Consumidor e BiConsumidor)
 
 
 > public interface Consumer<T> { … }
 
-Predicate - (Predicado e BiPredicado)
+### Predicate - (Predicado e BiPredicado)
 
-UnaryOperator e BinaryOperator
+### UnaryOperator e BinaryOperator
 
 
 
