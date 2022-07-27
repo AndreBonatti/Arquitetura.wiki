@@ -173,10 +173,8 @@ O caso mais simples e geral de um lambda é uma interface funcional com um méto
 
 List<Integer> numbers = Arrays.asList(1, 2, 3, 4, 5);
         
-numbers.stream()
-                .map(number -> number.doubleValue())
+numbers.stream().map(number -> number.doubleValue())
                 .forEach(System.out::println);
-
 
 ```
 
@@ -210,12 +208,12 @@ numbers.forEach(number -> System.out.println("Numero: "+ number) );
 
 ```java
 
-Map<String, Integer> ages = new HashMap<>();
-ages.put("Pedro", 25);
-ages.put("Joao", 24);
-ages.put("Samuel", 30);
+Map<String, Integer> map= new HashMap<>();
+map.put("Pedro", 25);
+map.put("Joao", 24);
+map.put("Samuel", 30);
 
-ages.forEach((name, age) -> System.out.println("Seu nome é : " + name + ", sua idade: " + age));
+map.forEach((name, age) -> System.out.println("Seu nome é : " + name + ", sua idade: " + age));
 
 ```
 
@@ -239,15 +237,15 @@ System.out.println(collect);
 
 ```java
 
- BiPredicate<String, Integer> filter = (x, y) -> {
-            return x.length() == y;
-        };
+BiPredicate<String, Integer> filter = (x, y) -> {
+    return x.length() == y;
+};
 
-        boolean result = filter.test("javascript", 6);
-        System.out.println(result);
+boolean result = filter.test("javascript", 6);
+System.out.println(result);
 
-        boolean result2 = filter.test("java", 4);
-        System.out.println(result2); 
+boolean result2 = filter.test("java", 4);
+System.out.println(result2); 
 
 ```
 
