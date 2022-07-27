@@ -1,5 +1,5 @@
 Conceitos
 
-Arquitetura Software
+[Arquitetura Software](https://github.com/AndreBonatti/Arquitetura/wiki/Arquitetura-Software)
 
-Arquitetura Java
+[Arquitetura Java](https://github.com/AndreBonatti/Arquitetura/wiki/Arquitetura-Java)
