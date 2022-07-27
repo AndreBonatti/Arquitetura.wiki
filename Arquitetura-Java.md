@@ -28,7 +28,7 @@
 
 ### `String`
 
-Conceito imutável, não há sobreescrita da variável para garantir que, não há acesso através de nenhum método, assim garantindo integridade do valor armazenado.
+Conceito imutável, não há sobreescrita da variável para garantir que, não há acesso através de nenhum método, assim garantindo integridade do valor armazenado. Ponto negativo alta alocação de memória toda vez que se usa uma String diferente, coloca em memória "EDEN" ou em concatenação de String acaba sendo requerido muitos acessos diretos em memória, por isso IDE ou softwares de inspeção de código, colocam como boas práticas conteúdos com String reutilizados várias vezes no código ser transformado em uma STRING STATIC "PERM" para ser criada apenas uma vez e acessada pelas demais.
 
 ```java
 
@@ -58,6 +58,7 @@ public class StringTest {
 
 ### `StringBuffer`
 
+A diferença para String que o StringBuffer pode ser mutável o valor, assim consumindo menos memória.
 O StringBuffer utiliza o conceito de thread safe, no caso abaixo simulamos o conceito utilizando o synchronized no método, ele garante que apenas um faça acesso por vez ao recurso, criando uma fila virtual (FIFO - first in first out), garantido a integridade do dado.
 Era o padrão em Collections até o Java 7, mas devido ao overhead e utilização de Streams e conceito sistemas distribuídos com baixo acoplamento dos dados (NOSQL e BI), essa abordagem está cada vez menos sendo utilizado.
 
