@@ -232,6 +232,40 @@ As organizações podem agregar a arquitetura orientada a eventos aos seus siste
 ![image](https://user-images.githubusercontent.com/20371636/181239281-af14d8da-64bf-4cbe-8b17-c30920bddf9d.png)
 <br /><br />
 
+
+## Estudo de caso trazendo para utilização prática
+
+
+> Com as abordagens, fez se transforma em uma melhor abordagem para construção de software em micro service java, chegando na abordagem abaixo:
+
+<br /><br />
+![image](https://user-images.githubusercontent.com/20371636/181599221-90f8b363-180c-4b29-8dd0-049bac80f666.png)
+<br /><br />
+
+```
+
+src/main
+|- configuration	                -> Configuração comunicação entrada e saída do projeto
+|- filter	                        -> Interceptação (autenticação e autorização, uuid rastreio, auditoria, html injection, 
+                                           tratamento retry mensagem, etc)
+in					-> Entrada (FACADE) “rest, fila, grpc, soap”
+- | - controller				-> Validação de dados.
+- | - listener				-> Fila ou tópico, consumer de evento
+out					-> Saída (FACADE) “rest, bd, fila”
+- | - repositories			-> Acesso ao armazenamento dados
+- | - rest				-> Chamada a serviços externo/interno 
+| - service				-> Business core, conecta entrada e saída.
+| - data				->Pacote de dados
+- | - model				-> modelos dados (bo/dto/vo/po)
+- | - entities				-> entidades BD orm
+|- resource 	                        -> arquivos de configuração/mensagem/etc
+
+src/test  (teste unitário / cobertura de código)
+|- service				-> Business test
+|- resource	-> arquivos de configuração/json modelo entrada
+```
+
+
 ## Fontes de referência
 
 https://medium.com/beelabacademy/domain-driven-design-vs-arquitetura-em-camadas-d01455698ec5
