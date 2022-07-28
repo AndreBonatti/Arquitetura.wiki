@@ -138,9 +138,22 @@ public class Gol extends Carro{
 
 Polimorfismo significa muitas formas , na orientação a objetos você pode enviar uma mesma mensagem para diferentes objetos e fazê-los responder da maneira correta. Você pode enviar a mensagem de dar marcha-ré para cada objeto semelhante a um carro e cada um vai se comportar de maneira diferente para atender a sua solicitação.
 
-> Polimorfismo é o princípio pelo qual duas ou mais classes derivadas de uma mesma superclasse podem invocar métodos que têm a mesma identificação (assinatura) mas comportamentos distintos, especializados para cada classe derivada, usando para tanto uma referência a um objeto do tipo da superclasse.
+> Polimorfismo (Vem do grego poli = muitas, morphos = forma), é o princípio pelo qual duas ou mais classes derivadas de uma mesma superclasse podem invocar métodos que têm a mesma identificação (assinatura) mas comportamentos distintos, especializados para cada classe derivada, usando para tanto uma referência a um objeto do tipo da superclasse.
 
 
+```java
+
+public static void main(String[] args) {
+        Carro gol = new Gol();
+        Carro fit= new Carro("Honda Fit");
+        List<Carro > listaAutomoveis = Arrays.asList(gol, fit);
+        for (Carro automovel : listaAutomoveis) {
+            automovel.acelerar();
+            automovel.frear();
+       }
+  }
+
+```
 
 
 ## `SRING, STRINGBUFFER E STRINGBUILDER`
