@@ -6,6 +6,15 @@
 
 ![image](https://user-images.githubusercontent.com/20371636/181388009-e26a9b79-e66b-4e76-a394-329c9e84e29b.png)
 
+`PARADIGMAS E DESAFIOS (CLOUD & ONPREMISE)`
+
+* Segurança
+* Escalabilidade
+* Interoperabilidade
+* Confiabilidade
+* Disponibilidade
+
+
 <br /><br /><br />
 
 ## `CONCEITO MONOLÍTO`
@@ -35,4 +44,4 @@
 <br /><br /><br />
 
 
-
+## `OBSERVABILITY`
