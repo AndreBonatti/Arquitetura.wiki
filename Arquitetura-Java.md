@@ -141,6 +141,46 @@ public class Gol extends Carro{
 
 <br />
 
+### `Interface`
+
+Quando temos métodos comuns a serem implementados por várias classes com comportamentos diferentes, dizemos que a "classe comum" é uma interface, que pode ser "herdada" pelas outras classes. A diferença entre a herança e a interface, que a interface não existe implementação ela só sinaliza os métodos a serem implementados, por isso para na herança se utiliza `extends` e a classe, na interface você implementa so métodos de assinatura com `implements`.
+
+
+```java
+public interface Automovel {
+    void acelerar();
+    void frear();
+}
+
+public class Carro implements Automovel {
+
+    @Override
+    public void acelerar() {
+        this.mecanismoAceleracao.acelerar();
+    }
+
+    @Override
+    public void frear() {
+        /* código do carro para frear */
+    }
+}
+
+public class Moto implements Automovel {
+
+    @Override
+    public void acelerar() {
+        /* código específico da moto para acelerar */
+    }
+
+    @Override
+    public void frear() {
+        /* código específico da moto para frear */
+    }
+}
+
+```
+<br />
+
 ### `Polimorfismo`
 
 
@@ -152,25 +192,55 @@ Polimorfismo significa muitas formas , na orientação a objetos você pode envi
 
 ```java
 
-public static void main(String[] args) {
-        Carro gol = new Gol();
-        Carro fit= new Carro("Honda Fit");
-        List<Carro > listaAutomoveis = Arrays.asList(gol, fit);
-        for (Carro automovel : listaAutomoveis) {
+public class Main {
+    public static void main(String[] args) {
+        Automovel moto = new Moto("Yamaha XPTO-100", new MecanismoDeAceleracaoDeMotos())
+        Automovel carro = new Carro("Honda Fit", new MecanismoDeAceleracaoDeCarros())
+        List<Automovel> listaAutomoveis = Arrays.asList(moto, carro);
+        for (Automovel automovel : listaAutomoveis) {
             automovel.acelerar();
-            automovel.frear();
-       }
-  }
+        }
+    }
+}
 
 ```
-
-<br />
-
-### `Interface`
-
 <br />
 
 ### `Abstract`
+
+> Pode-se dizer que as servem como “modelo” para outras classes que dela herdem, não podendo ser instanciada por si só. Para ter um objeto de uma classe abstrata é necessário criar uma classe mais especializada herdando dela e então instanciar essa nova classe. Os métodos da classe abstrata devem então serem sobrescritos nas classes filhas.
+
+```java
+/* Classe Pai */
+abstract class Conta {
+
+	private double saldo;
+
+	public void setSaldo(double saldo) {
+		this.saldo = saldo;
+	}
+
+	public double getSaldo() {
+		return saldo;
+	}
+
+	public abstract void imprimeExtrato();
+
+}
+
+```
+
+```java
+/* Classe Filha */
+public class ContaPoupanca extends Conta {
+
+	@Override
+	public void imprimeExtrato() {
+		System.out.println("### Extrato da Conta ###");
+
+	}
+}
+```
 
 <br />
 
