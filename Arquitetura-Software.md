@@ -242,8 +242,8 @@ As organizações podem agregar a arquitetura orientada a eventos aos seus siste
 ![image](https://user-images.githubusercontent.com/20371636/181599221-90f8b363-180c-4b29-8dd0-049bac80f666.png)
 <br /><br />
 
-```
 
+```
 src/main
 |- configuration	                -> Configuração comunicação entrada e saída do projeto
 |- filter	                        -> Interceptação (autenticação e autorização, uuid rastreio, auditoria, html injection, 
@@ -262,7 +262,8 @@ out					-> Saída (FACADE) “rest, bd, fila”
 
 src/test  (teste unitário / cobertura de código)
 |- service				-> Business test
-|- resource	-> arquivos de configuração/json modelo entrada
+|- resource	                        -> arquivos de configuração/json modelo entrada
+
 ```
 
 
