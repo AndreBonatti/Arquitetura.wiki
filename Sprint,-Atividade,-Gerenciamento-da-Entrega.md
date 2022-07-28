@@ -1,13 +1,10 @@
-Ferramentas de Gestão
+## Gestão
 
+## Descrição da atividade
 
-Descrição da atividade
+## GitFlow 
 
-
-GitFlow 
-
-
-CI/CD
+## CI/CD
 
 ![image](https://user-images.githubusercontent.com/20371636/181388510-35d27449-a847-45b9-9798-871b588a3e55.png)
 
