@@ -43,5 +43,11 @@
 
 <br /><br /><br />
 
+## `DOCKER`
+<br /><br /><br />
+
+## `KUBERNETES X OPENSHIFT`
+<br /><br /><br />
 
 ## `OBSERVABILITY`
+<br /><br /><br />
