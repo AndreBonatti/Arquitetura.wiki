@@ -114,7 +114,24 @@ public class Carro {
 
 ### `Herança`
  
+Quando dizemos que uma classe A é um tipo de classe B, dizemos que a classe A herda as características da classe B e que a classe B é mãe da classe A, estabelecendo então uma relação de herança entre ela.
 
+>Herança é um mecanismo que permite que características comuns a diversas classes sejam agrupadas em uma classe base, ou superclasse. A partir de uma classe base, outras classes podem ser especificadas. Cada classe derivada ou subclasse apresenta as características (estrutura e métodos) da classe base e acrescenta a elas o que for definido de particularidade para ela.
+
+```java
+public class Gol extends Carro{
+
+    public Gol(String modelo) {
+        super("Volkswagen Gol");
+    }
+
+    @Override
+    public void acelerar() {
+        super.acelerar();
+    }
+}
+
+```
 
 ### `Polimorfismo`
 
