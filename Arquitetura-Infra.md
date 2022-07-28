@@ -2,7 +2,7 @@
 
 >Conforme a complexidade e o volume de dados dos softwares core business vem aumentando, estamos vendo toda a infra estrutura está tendo que acompanhar esse ritmo passando por evoluções que demanda cada vez mais capacidade "desde da equipe de desenvolvimento, quanto implantação e sustentação" para conseguir aumentar de forma sustentável seus serviços "Seja no paradigma on-premise, híbrida ou cloud".
 
-<br /><br /><br />
+<br /><br />
 
 ![image](https://user-images.githubusercontent.com/20371636/181388009-e26a9b79-e66b-4e76-a394-329c9e84e29b.png)
 
