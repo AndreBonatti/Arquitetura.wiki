@@ -2,7 +2,13 @@ Conceitos
 
 [Arquitetura Software](https://github.com/AndreBonatti/Arquitetura/wiki/Arquitetura-Software)
 
-
+* Conceitos de Arquitetura e planejamento de software
+* Domain Driver Design - DDD | “VISÃO GESTÃO” (Eric Evans)
+* Clean Architecture / Clean Code | “VISÃO SOFTWARE” (Robert Cecil Martin)
+* Hexagonal Architecture “VISÃO SOFTWARE” (Alistair Cockburn)
+* Arquitetura orientada a serviço “VISÃO SOLUÇÃO”
+* Arquitetura orientada a eventos “VISÃO SOLUÇÃO”
+<br />
 
 [Arquitetura Java](https://github.com/AndreBonatti/Arquitetura/wiki/Arquitetura-Java)
 
@@ -23,5 +29,6 @@ Conceitos
   * Consumer - (Consumidor e BiConsumidor)
   * Predicate - (Predicado e BiPredicado)
   * UnaryOperator e BinaryOperator
+<br />
 
 [Arquitetura Infra](https://github.com/AndreBonatti/Arquitetura/wiki/Arquitetura-Infra)
