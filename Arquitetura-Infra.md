@@ -41,9 +41,34 @@
 
 ## `CONCEITO SERVLESS`
 
+‍> A solução Serverless consiste basicamente em uma estrutura de servidor web — uma camada FaaS (Função como Serviço). Quando se fala em datacenters e servidores, a arquitetura Serverless passou a ser uma das tendências, definição dada inicialmente para aplicações que rodam em serviços terceirizados na nuvem.
+
+Vantagens:
+
+* Gerenciamento operacional simplificado 
+* Rápida inovação
+* Custo operacional reduzido
+* Flexibilidade
+* Redução ameaças diretas à infraestrutura
+* Integração dos diferentes setores da empresa
+
+Desvantagens:
+
+* Dificuldade de debug
+* Dependência de terceiro
+* Complexidade de arquitetura
+* "Delay" ou atraso na primeira requisição (normalmente provisionamento de estrutura é dinâmico, então como não há provisionamento constante geralmente há uma demora para subir o sistema e atender a requisição)
+
+
+
 <br /><br /><br />
 
 ## `DOCKER`
+
+> Docker é um conjunto de produtos de plataforma como serviço que usam virtualização de nível de sistema operacional para entregar software em pacotes chamados contêineres. Os contêineres são isolados uns dos outros e agrupam seus próprios softwares, bibliotecas e arquivos de configuração.
+
+Uma das qualidades mais apreciadas do docker é que os ambientes são transformado em uma imagem que pode ser replicado em diferentes sistemas e formatos, com praticamente a mesmas configurações, coloco uma observação "não da pra medir ou testar completamente ambiente localhost, de um ambiente on premise corporativo e um ambiente cloud", mas conseguimos afastar problemas como versão de sistema operacional, versão de software, etc.
+
 <br /><br /><br />
 
 ## `KUBERNETES X OPENSHIFT`
