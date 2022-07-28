@@ -166,6 +166,14 @@ public static void main(String[] args) {
 
 <br />
 
+### `Interface`
+
+<br />
+
+### `Abstract`
+
+<br />
+
 ## `SRING, STRINGBUFFER E STRINGBUILDER`
 
 ### `String`
