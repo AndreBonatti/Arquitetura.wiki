@@ -495,4 +495,14 @@ System.out.println(somar.apply(3, 4));
 
 Especializações de UnaryOperator e BinaryOperator que podem ser usadas com valores primitivos, como DoubleUnaryOperator , IntUnaryOperator , LongUnaryOperator , DoubleBinaryOperator , IntBinaryOperator e LongBinaryOperator.
 
+
+
+Referencias
+
+https://www.alura.com.br/artigos/poo-programacao-orientada-a-objetos
+
+https://www.devmedia.com.br/polimorfismo-classes-abstratas-e-interfaces-fundamentos-da-poo-em-java/26387
+
+https://www.macoratti.net/oo_conc2.htm#:~:text=Orienta%C3%A7%C3%A3o%20a%20objeto%20%C3%A9%20um,opera%C3%A7%C3%B5es%20que%20manipulam%20estes%20dados.
+
 ***
