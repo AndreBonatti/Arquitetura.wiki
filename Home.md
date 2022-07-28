@@ -2,7 +2,6 @@ Conceitos
 
 [Arquitetura Software](https://github.com/AndreBonatti/Arquitetura/wiki/Arquitetura-Software)
 
-* Conceitos de Arquitetura e planejamento de software
 * Domain Driver Design - DDD | “VISÃO GESTÃO” (Eric Evans)
 * Clean Architecture / Clean Code | “VISÃO SOFTWARE” (Robert Cecil Martin)
 * Hexagonal Architecture “VISÃO SOFTWARE” (Alistair Cockburn)
