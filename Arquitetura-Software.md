@@ -236,7 +236,7 @@ As organizações podem agregar a arquitetura orientada a eventos aos seus siste
 ## Estudo de caso trazendo para utilização prática
 
 
-> Com as abordagens, fez se transforma em uma melhor abordagem para construção de software em micro service java, chegando na abordagem abaixo:
+> Com as abordagens acima, fez necessário uma abordagem menos verbosa, mas aderente ao proposto, visando o "core business", construção de software em micro service java, chegando na modelagem abaixo:
 
 <br /><br />
 ![image](https://user-images.githubusercontent.com/20371636/181599221-90f8b363-180c-4b29-8dd0-049bac80f666.png)
