@@ -26,6 +26,105 @@ Conceitos bases para certificação oracle java
 
 ## `CONCEITO ORIENTAÇÃO OBJETO`
 
+`Programação orientada a objetos (POO)`
+
+Orientação a objeto  é um conceito que esta relacionado com a ideia de classificar , organizar e abstrair coisas. 
+
+> O termo orientação a objetos significa organizar  o mundo real como uma coleção de objetos que incorporam estrutura de dados e um conjunto de operações que manipulam estes dados.
+
+O que são classes e objetos?
+
+Uma classe é um gabarito para a definição de objetos. Através da definição de uma classe, descreve-se que propriedades -- ou atributos -- o objeto terá.
+Uma classe mantém dois elementos importantes : estrutura e comportamento.
+
+* Uma estrutura representa os atributos que descrevem a classe.
+* Um comportamento representa os serviços que a classe suporta.
+
+<br />
+
+```java
+public class Carro {
+
+    Double velocidade;
+    String modelo;
+
+    public Carro(String modelo) {
+        this.modelo = modelo;
+        this.velocidade = 0d;
+    }
+
+    public void acelerar() {
+        /* código do carro para acelerar */
+    }
+
+    public void frear() {
+        /* código do carro para frear */
+    }
+}
+
+```
+
+![image](https://user-images.githubusercontent.com/20371636/181511091-4cbee8ff-cc0a-42b9-9df6-8251a575fcde.png)
+
+
+### `Encapsulamento`
+
+Encapsular significa "ocultar informações"  ele define que cada objeto contém todos os detalhes de implementação necessários sobre como ele funciona e oculta os detalhes internos sobre como ele executa os serviços.
+
+```java
+public class Carro {
+
+    private Double velocidade;
+    private String modelo;
+
+    public Carro(String modelo) {
+        this.modelo = modelo;
+        this.velocidade = 0d;
+    }
+
+    public void acelerar() {
+        /* código do carro para acelerar */
+    }
+
+    public void frear() {
+        /* código do carro para frear */
+    }
+
+    public Double getVelocidade() {
+        return velocidade;
+    }
+
+    public String getModelo() {
+        return modelo;
+    }
+
+    public void setVelocidade(Double velocidade) {
+        this.velocidade = velocidade;
+    }
+    public void setModelo(String modelo) {
+        this.modelo = modelo;
+    }
+}
+
+```
+
+![image](https://user-images.githubusercontent.com/20371636/181511622-41dbcab4-e4f0-4770-b3b3-5c46bb2f9d1f.png)
+
+
+
+### `Herança`
+ 
+
+
+### `Polimorfismo`
+
+
+Polimorfismo significa muitas formas , na orientação a objetos você pode enviar uma mesma mensagem para diferentes objetos e fazê-los responder da maneira correta. Você pode enviar a mensagem de dar marcha-ré para cada objeto semelhante a um carro e cada um vai se comportar de maneira diferente para atender a sua solicitação.
+
+> Polimorfismo é o princípio pelo qual duas ou mais classes derivadas de uma mesma superclasse podem invocar métodos que têm a mesma identificação (assinatura) mas comportamentos distintos, especializados para cada classe derivada, usando para tanto uma referência a um objeto do tipo da superclasse.
+
+
+
 
 ## `SRING, STRINGBUFFER E STRINGBUILDER`
 
