@@ -71,6 +71,8 @@ public class Carro {
 
 Encapsular significa "ocultar informações"  ele define que cada objeto contém todos os detalhes de implementação necessários sobre como ele funciona e oculta os detalhes internos sobre como ele executa os serviços.
 
+<br />
+
 ```java
 public class Carro {
 
@@ -107,8 +109,10 @@ public class Carro {
 }
 
 ```
+<br />
 
 ![image](https://user-images.githubusercontent.com/20371636/181511622-41dbcab4-e4f0-4770-b3b3-5c46bb2f9d1f.png)
+<br />
 
 
 
@@ -117,6 +121,8 @@ public class Carro {
 Quando dizemos que uma classe A é um tipo de classe B, dizemos que a classe A herda as características da classe B e que a classe B é mãe da classe A, estabelecendo então uma relação de herança entre ela.
 
 >Herança é um mecanismo que permite que características comuns a diversas classes sejam agrupadas em uma classe base, ou superclasse. A partir de uma classe base, outras classes podem ser especificadas. Cada classe derivada ou subclasse apresenta as características (estrutura e métodos) da classe base e acrescenta a elas o que for definido de particularidade para ela.
+
+<br />
 
 ```java
 public class Gol extends Carro{
@@ -133,6 +139,8 @@ public class Gol extends Carro{
 
 ```
 
+<br />
+
 ### `Polimorfismo`
 
 
@@ -140,6 +148,7 @@ Polimorfismo significa muitas formas , na orientação a objetos você pode envi
 
 > Polimorfismo (Vem do grego poli = muitas, morphos = forma), é o princípio pelo qual duas ou mais classes derivadas de uma mesma superclasse podem invocar métodos que têm a mesma identificação (assinatura) mas comportamentos distintos, especializados para cada classe derivada, usando para tanto uma referência a um objeto do tipo da superclasse.
 
+<br />
 
 ```java
 
@@ -155,6 +164,7 @@ public static void main(String[] args) {
 
 ```
 
+<br />
 
 ## `SRING, STRINGBUFFER E STRINGBUILDER`
 
