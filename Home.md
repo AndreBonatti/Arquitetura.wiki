@@ -31,3 +31,9 @@ Conceitos
 <br />
 
 [Arquitetura Infra](https://github.com/AndreBonatti/Arquitetura/wiki/Arquitetura-Infra)
+
+* CONCEITO MONOLÍTO
+* CONCEITO FRONT & BACK
+* CONCEITO MICROSERVICE
+* CONCEITO SOA
+* CONCEITO SERVLESS
