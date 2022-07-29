@@ -26,7 +26,7 @@ Prints das telas relacionadas, links ou documentação.
 
 ***
 
-**Refinamento Business com stakeholder**
+**Refinamento business com stakeholder**
 
 `Analise do PO` No sistema de vendas, preciso que seja o CPF um campo obrigatório e válido a partir de agora, com a propagação no relatório de vendas, gráfico xyz de BI na tela incial do projeto.
 
