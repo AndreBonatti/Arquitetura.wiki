@@ -15,6 +15,7 @@ Conceitos
 * Descrição da atividade
 * GitFlow
 * CI/CD
+<br />
 
 [Arquitetura Java](https://github.com/AndreBonatti/Arquitetura/wiki/Arquitetura-Java)
 
@@ -40,7 +41,7 @@ Conceitos
 [Framework Java Microservice](https://github.com/AndreBonatti/Arquitetura/wiki/Framework-Java-Microservice)
 * SPRINGBOOT
 * QUARKUS
-
+<br />
 
 [Arquitetura Infra](https://github.com/AndreBonatti/Arquitetura/wiki/Arquitetura-Infra)
 
@@ -52,5 +53,5 @@ Conceitos
 * Docker
 * Kubernetes X Openshift
 * Observability
-
+<br />
 
