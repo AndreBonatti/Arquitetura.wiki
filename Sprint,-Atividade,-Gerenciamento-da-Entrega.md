@@ -22,9 +22,15 @@ Exemplo de cenário:
 
 `Necessidade do stakeholder` O sistema antes não exigia CPF na nota e agora é obrigatório.
 
+Prints das telas relacionadas, links ou documentação.
+
+***
+
+**Refinamento Business com stakeholder**
+
 `Analise do PO` No sistema de vendas, preciso que seja o CPF um campo obrigatório e válido a partir de agora, com a propagação no relatório de vendas, gráfico xyz de BI na tela incial do projeto.
 
-Prints das telas relacionadas.
+Prints das telas relacionadas, links ou documentação.
 
 ***
 
