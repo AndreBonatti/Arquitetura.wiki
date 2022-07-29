@@ -1,5 +1,3 @@
-Conceitos
-
 [Arquitetura Software](https://github.com/AndreBonatti/Arquitetura/wiki/Arquitetura-Software)
 
 * Domain Driver Design - DDD | “VISÃO GESTÃO” (Eric Evans)
