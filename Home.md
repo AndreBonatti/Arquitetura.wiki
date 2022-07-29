@@ -9,6 +9,13 @@ Conceitos
 * Arquitetura orientada a eventos “VISÃO SOLUÇÃO”
 <br />
 
+[Sprint, Atividade, Gerenciamento da Entrega](https://github.com/AndreBonatti/Arquitetura/wiki/Sprint,-Atividade,-Gerenciamento-da-Entrega)
+* SCRUM
+* Gestão
+* Descrição da atividade
+* GitFlow
+* CI/CD
+
 [Arquitetura Java](https://github.com/AndreBonatti/Arquitetura/wiki/Arquitetura-Java)
 
 * Conceito JVM
@@ -30,21 +37,17 @@ Conceitos
   * UnaryOperator e BinaryOperator
 <br />
 
+
+
 [Arquitetura Infra](https://github.com/AndreBonatti/Arquitetura/wiki/Arquitetura-Infra)
 
-* CONCEITO MONOLÍTO
-* CONCEITO FRONT & BACK
-* CONCEITO MICROSERVICE
-* CONCEITO SOA
-* CONCEITO SERVLESS
-* DOCKER
-* KUBERNETES X OPENSHIFT
-* OBSERVABILITY
+* Conceito Monolíto
+* Conceito Microservice
+* Conceito FRONT & BACK
+* Conceito SOA
+* Conceito Serverless
+* Docker
+* Kubernetes X Openshift
+* Observability
 
 
-[Sprint, Atividade, Gerenciamento da Entrega](https://github.com/AndreBonatti/Arquitetura/wiki/Sprint,-Atividade,-Gerenciamento-da-Entrega)
-* SCRUM
-* Gestão
-* Descrição da atividade
-* GitFlow
-* CI/CD
