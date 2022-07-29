@@ -40,3 +40,11 @@ Conceitos
 * DOCKER
 * KUBERNETES X OPENSHIFT
 * OBSERVABILITY
+
+
+[Sprint, Atividade, Gerenciamento da Entrega](https://github.com/AndreBonatti/Arquitetura/wiki/Sprint,-Atividade,-Gerenciamento-da-Entrega)
+* SCRUM
+* Gestão
+* Descrição da atividade
+* GitFlow
+* CI/CD
