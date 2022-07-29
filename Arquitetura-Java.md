@@ -368,7 +368,7 @@ public class StringBuilderTest {
 
 ```
 
-## `CONCEITO INTERFACE FUNCIONAL / STREAMS`
+## `Interface Funcional / Streams`
 
 O paradigma funcional, foi adotado a partir do java 8 com o intuito de deixar a linguagem Java mais dinâmica e menos verbosa. Para essa abordagem foi criado o conceito de interface funcional no java, onde uma interface tem apenas uma assinatura e vincula isso a um método único que pode ser encadeado.
 
