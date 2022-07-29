@@ -22,7 +22,7 @@ Conceitos
   * String
   * StringBuffer
   * StringBuilder
-* CONCEITO INTERFACE FUNCIONAL / STREAMS
+* Interface Funcional / Streams
   * Function - (Função e BiFunção)
   * Supplier - (Fornecedor)
   * Consumer - (Consumidor e BiConsumidor)
