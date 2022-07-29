@@ -1,4 +1,4 @@
-`CONCEITO ARQUITETURA INFRA`
+`Conceito Arquitetura Infra`
 
 >Conforme a complexidade e o volume de dados dos softwares core business vem aumentando, estamos vendo toda a infra estrutura está tendo que acompanhar esse ritmo passando por evoluções que demanda cada vez mais capacidade "desde da equipe de desenvolvimento, quanto implantação e sustentação" para conseguir aumentar de forma sustentável seus serviços "Seja no paradigma on-premise, híbrida ou cloud".
 
@@ -17,7 +17,7 @@
 
 <br /><br /><br />
 
-## `CONCEITO MONOLÍTO`
+## `Conceito Monolíto`
 
 ![image](https://user-images.githubusercontent.com/20371636/181387701-947a209a-51de-494e-b484-b7449f67821e.png)
 <br /><br />
@@ -25,11 +25,11 @@
 <br /><br /><br />
 
 
-## `CONCEITO MICROSERVICE`
+## `Conceito Microservice`
 <br /><br /><br />
 
 
-## `CONCEITO FRONT & BACK`
+## `Conceito FRONT & BACK`
 
 ![image](https://user-images.githubusercontent.com/20371636/181387757-4531c550-a156-4682-8c65-8a7e173ad3c7.png)
 <br /><br />
@@ -37,12 +37,12 @@
 <br /><br /><br />
 
 
-## `CONCEITO SOA`
+## `Conceito SOA`
 
 ![image](https://user-images.githubusercontent.com/20371636/181388183-3e09e8d7-70c3-4a55-92ce-e955aa4e71d7.png)
 <br /><br /><br />
 
-## `CONCEITO SERVLESS`
+## `Conceito Serverless`
 
 ‍> A solução Serverless consiste basicamente em uma estrutura de servidor web — uma camada FaaS (Função como Serviço). Quando se fala em datacenters e servidores, a arquitetura Serverless passou a ser uma das tendências, definição dada inicialmente para aplicações que rodam em serviços terceirizados na nuvem.
 
@@ -66,7 +66,7 @@ Desvantagens:
 
 <br /><br /><br />
 
-## `DOCKER`
+## `Docker`
 
 > Docker é um conjunto de produtos de plataforma como serviço que usam virtualização de nível de sistema operacional para entregar software em pacotes chamados contêineres. Os contêineres são isolados uns dos outros e agrupam seus próprios softwares, bibliotecas e arquivos de configuração.
 
@@ -74,8 +74,8 @@ Uma das qualidades mais apreciadas do docker é que os ambientes são transforma
 
 <br /><br /><br />
 
-## `KUBERNETES X OPENSHIFT`
+## `Kubernetes X Openshift`
 <br /><br /><br />
 
-## `OBSERVABILITY`
+## `Observability`
 <br /><br /><br />
