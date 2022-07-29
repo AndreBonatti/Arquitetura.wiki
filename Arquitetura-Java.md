@@ -1,6 +1,6 @@
 `Conceitos bases para certificação oracle java`
 
-## `CONCEITO JVM`
+## `Conceito JVM`
 
 ![](https://github.com/AndreBonatti/Arquitetura/blob/main/images/JVM_1.png)
 
@@ -24,7 +24,7 @@
 <br/><br/>
 
 
-## `CONCEITO ORIENTAÇÃO OBJETO`
+## `Conceito Orientação Objeto`
 
 `Programação orientada a objetos (POO)`
 
@@ -113,7 +113,6 @@ public class Carro {
 
 ![image](https://user-images.githubusercontent.com/20371636/181511622-41dbcab4-e4f0-4770-b3b3-5c46bb2f9d1f.png)
 <br />
-
 
 
 ### `Herança`
@@ -245,7 +244,7 @@ public class ContaPoupanca extends Conta {
 
 <br />
 
-## `SRING, STRINGBUFFER E STRINGBUILDER`
+## `String, StringBuffer e StringBuilder`
 
 ### `String`
 
