@@ -11,14 +11,14 @@ Conceitos
 
 [Arquitetura Java](https://github.com/AndreBonatti/Arquitetura/wiki/Arquitetura-Java)
 
-* CONCEITO JVM
-* CONCEITO ORIENTAÇÃO OBJETO
+* Conceito JVM
+* Conceito Orientação Objeto
   * Encapsulamento
   * Herança
   * Polimorfismo
   * Interface
   * Abstract
-* SRING, STRINGBUFFER E STRINGBUILDER
+* String, StringBuffer e StringBuilder
   * String
   * StringBuffer
   * StringBuilder
