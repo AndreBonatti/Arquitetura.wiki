@@ -22,7 +22,7 @@
 Arquitetura Monolítica é um sistema único, não dividido, que roda em um único processo, uma aplicação de software em que diferentes componentes estão ligados a um único programa dentro de uma única plataforma.
 
 ![image](https://user-images.githubusercontent.com/20371636/181387701-947a209a-51de-494e-b484-b7449f67821e.png)
-<br /><br />
+<br /><br /><br />
 ![image](https://user-images.githubusercontent.com/20371636/181613591-eb393e7e-fb6f-42af-9254-eb0dddba5011.png)
 <br /><br /><br />
 
@@ -39,11 +39,10 @@ Devido ao novo conceito de internet, a camada de front e back tiverem que ser un
 Arquitetura de microservice é um conceito ligado à arquitetura de uma aplicação no qual pequenos serviços autônomos se comunicam usando APIs (Application Programming Interface ou Interface de Programação de Aplicações). Conforme o conceito da internet foi aumentando a quantidade de usuários que interagem no sistema, foi necessário criar novos paradigmas para conseguir da vazão a demandas e "aumentar e ou diminuir" quando não mais necessário, para isso começou a divisão de serviços menores com domínios mais especializados, mais maleáveis e fáceis de dar manutenção olhando por serviço, mas complexo para infraestrutura com muitos mais nós "malhas de apis" e muito mais aplicações, pois agora um pequeno micro serviço pode ter N instancias para dar vazão as requisições.
 
 <br /><br /><br />
-![image](https://user-images.githubusercontent.com/20371636/182240484-7236f18b-e7a3-43e3-9492-dbacfd86f357.png)
-<br /><br /><br />
 ![image](https://user-images.githubusercontent.com/20371636/181613679-e17a453a-c576-48e9-bb24-51540461fbce.png)
 <br /><br /><br />
-
+![image](https://user-images.githubusercontent.com/20371636/182240484-7236f18b-e7a3-43e3-9492-dbacfd86f357.png)
+<br /><br /><br />
 
 ## `Conceito SOA`
 
