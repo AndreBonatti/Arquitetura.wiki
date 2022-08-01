@@ -42,7 +42,7 @@ Arquitetura de microservice é um conceito ligado à arquitetura de uma aplicaç
 <br /><br /><br />
 ![image](https://user-images.githubusercontent.com/20371636/181613679-e17a453a-c576-48e9-bb24-51540461fbce.png)
 <br /><br /><br />
-![image](https://user-images.githubusercontent.com/20371636/182240484-7236f18b-e7a3-43e3-9492-dbacfd86f357.png)
+![image](https://user-images.githubusercontent.com/20371636/182258586-502b14fa-eacf-4568-9d6c-df2fe641ec40.png)
 <br /><br /><br />
 
 ## `Vantagens e Desvantagens, melhores aplicações para cada`
@@ -104,7 +104,7 @@ Arquitetura de microservice é um conceito ligado à arquitetura de uma aplicaç
 * Complexidade de arquitetura
 * "Delay" ou atraso na primeira requisição (normalmente provisionamento de estrutura é dinâmico, então como não há provisionamento constante geralmente há uma demora para subir o sistema e atender a requisição)
 
-<br /><br /><br />
+<br /><br />
 
 ## POD
 
@@ -114,7 +114,7 @@ O contexto compartilhado de um Pod é um conjunto de namespaces, cgroups e poten
 
 Em termos de conceitos do Docker, um Pod é semelhante a um grupo de contêineres do Docker com namespaces compartilhados e volumes de sistema de arquivos compartilhados.
 
-<br /><br /><br />
+<br /><br />
 
 ## `Docker`
 
@@ -122,23 +122,29 @@ Em termos de conceitos do Docker, um Pod é semelhante a um grupo de contêinere
 
 Uma das qualidades mais apreciadas do docker é que os ambientes são transformado em uma imagem que pode ser replicado em diferentes sistemas e formatos, com praticamente a mesmas configurações, coloco uma observação "não da pra medir ou testar completamente ambiente localhost, de um ambiente on premise corporativo e um ambiente cloud", mas conseguimos afastar problemas como versão de sistema operacional, versão de software, etc.
 
-<br /><br /><br />
-
+<br /><br />
 
 ## `Docker Compose`
 
-<br /><br /><br />
+Docker compose é uma ferramenta para definição e execução de múltiplos containers Docker. Com ela é possível configurar todos os parâmetros necessários para executar cada container a partir de um arquivo de definição. Dentro desse arquivo, definimos cada container como serviço, ou seja, sempre que esse texto citar serviço de agora em diante, imagine que é a definição que será usada para iniciar um container, tal como portas expostas, variáveis de ambiente e afins.
 
+Com o Docker Compose podemos também especificar quais volumes e rede serão criados para serem utilizados nos parâmetros dos serviços, ou seja, isso quer dizer que não preciso criá-los manualmente para que os serviços utilizem recursos adicionais de rede e volume.
+
+O arquivo de definição do Docker Compose é o local onde é especificado todo o ambiente (rede, volume e serviços), ele é escrito seguindo o formato [YAML](https://en.wikipedia.org/wiki/YAML). Esse arquivo por padrão tem como nome [docker-compose.yml](https://docs.docker.com/compose/compose-file/).
+
+<br /><br />
 
 ## `Kubernetes X Openshift`
 
-Kubernetes é o "kernel"
+**Kubernetes é o "kernel"**
+
 No CoreOS, considerávamos o Kubernetes como o "kernel" dos sistemas distribuídos. Reconhecemos que um agendamento de tarefas bem projetado, operado em várias máquinas e capaz de reconciliar o estado de cargas de trabalho gerenciadas, promoveria naturalmente a colaboração - da mesma forma como o kernel do Linux fez com o agendamento das cargas de trabalho em um host único. Seguindo essa lógica, sabíamos que as soluções se diferenciariam entre si com base na importância atribuída às preocupações de seus usuários.
 
-OpenShift é a distribuição
+**OpenShift é a distribuição**
+
 Essa é uma diferença importante. A equipe responsável pelo OpenShift produziu uma distribuição do Kubernetes que se concentrava na experiência de desenvolvedores que precisavam criar a próxima geração de aplicações nativas em nuvem. A equipe responsável pelo Tectonic (a distribuição do CoreOS do Kubernetes) se concentrou na experiência de equipes de operações e administradores que precisavam resolver problemas no sistema operacional e no próprio Kubernetes rapidamente. Com a próxima versão do OpenShift 4.0, ofereceremos interfaces para esses dois públicos. Assim, teremos uma plataforma que atenderá a essas necessidades especializadas.
 
-<br /><br /><br />
+<br /><br />
 
 ## `Observability`
 
@@ -158,6 +164,6 @@ O benefício abrangente da observabilidade é que, com todas as outras coisas se
 * Dimensione a observabilidade automaticamente. Por exemplo, você pode especificar a instrumentação e a agregação de dados como parte de uma configuração de cluster do Kubernetes e começar a reunir telemetria a partir do momento em que ela aumenta até diminuir.
 * Ative a correção automatizada e a infraestrutura de aplicativos de autocorreção. Combine observabilidade com recursos de automação e aprendizado de máquina AIOps para prever problemas com base nas saídas do sistema e resolvê-los sem intervenção do gerenciamento.
 
-<br /><br /><br />
+<br /><br />
 
 ![image](https://user-images.githubusercontent.com/20371636/182257924-a1b1f7ed-9d4b-45f2-963a-e2700f622b36.png)
