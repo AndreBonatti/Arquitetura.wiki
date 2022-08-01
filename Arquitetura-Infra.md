@@ -55,6 +55,7 @@ Arquitetura de microservice é um conceito ligado à arquitetura de uma aplicaç
 * Desenvolver: No primeiro momento fácil de contruir e colocar no ar, pois tudo fica concentrado em uma única aplicação;
 * Testar: fazer o teste como um todo, a lógica fica concentrado no mesmo código;
 * Escalar: até certo ponto é fácil aumentar a demanda de um servidor único á mais fácil escalar, memória, CPU, etc.
+
 **Desvantagens**:
 * Manutenção: Quanto mais cresce, mais difícil manter;
 * Alterações: necessário buildar tudo toda vez;
@@ -71,6 +72,7 @@ Arquitetura de microservice é um conceito ligado à arquitetura de uma aplicaç
 * Independência e agilidade: os deploys de cada microsserviço são totalmente independentes e mais rápidos;
 * Objetividade: a organização é feita de acordo com a organização do produto e do negócio;
 * Flexibilidade: é possível dividir em equipes para trabalhar de forma separada e totalmente independente em cada serviço.
+
 **Desvantagens**:
 * Quando a arquitetura do sistema é feita, a divisão dos serviços(ponto de atenção): isso pode fazer com que se leve um pouco mais de tempo para chegar na divisão perfeita, de forma que no futuro a aplicação não sejam vários sistemas monolíticos separados e com funções que até se repetem;
 * Há replicação de código de resposta ou de infraestrutura: o que existe de padrão em um serviço provavelmente existirá nos outros serviços também;
@@ -87,7 +89,7 @@ Arquitetura de microservice é um conceito ligado à arquitetura de uma aplicaç
 
 ‍> A solução Serverless consiste basicamente em uma estrutura de servidor web — uma camada FaaS (Função como Serviço). Quando se fala em datacenters e servidores, a arquitetura Serverless passou a ser uma das tendências, definição dada inicialmente para aplicações que rodam em serviços terceirizados na nuvem.
 
-Vantagens:
+**Vantagens**:
 
 * Gerenciamento operacional simplificado 
 * Rápida inovação
@@ -96,7 +98,7 @@ Vantagens:
 * Redução ameaças diretas à infraestrutura
 * Integração dos diferentes setores da empresa
 
-Desvantagens:
+**Desvantagens**:
 
 * Dificuldade de debug
 * Dependência de terceiro
