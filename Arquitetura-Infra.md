@@ -14,8 +14,7 @@
 * Confiabilidade
 * Disponibilidade
 
-
-<br /><br /><br />
+<br /><br />
 
 ## `Conceito Monolíto`
 
@@ -87,7 +86,7 @@ Arquitetura de microservice é um conceito ligado à arquitetura de uma aplicaç
 
 ## `Conceito Serverless`
 
-‍> A solução Serverless consiste basicamente em uma estrutura de servidor web — uma camada FaaS (Função como Serviço). Quando se fala em datacenters e servidores, a arquitetura Serverless passou a ser uma das tendências, definição dada inicialmente para aplicações que rodam em serviços terceirizados na nuvem.
+> A solução Serverless consiste basicamente em uma estrutura de servidor web — uma camada FaaS (Função como Serviço). Quando se fala em datacenters e servidores, a arquitetura Serverless passou a ser uma das tendências, definição dada inicialmente para aplicações que rodam em serviços terceirizados na nuvem.
 
 **Vantagens**:
 
@@ -105,7 +104,15 @@ Arquitetura de microservice é um conceito ligado à arquitetura de uma aplicaç
 * Complexidade de arquitetura
 * "Delay" ou atraso na primeira requisição (normalmente provisionamento de estrutura é dinâmico, então como não há provisionamento constante geralmente há uma demora para subir o sistema e atender a requisição)
 
+<br /><br /><br />
 
+## POD
+
+Um pod é um grupo de um ou mais containers, com recursos de armazenamento, rede compartilhada e uma especificação de como executar os contêineres. O conteúdo de um pod é sempre colocado e programado conjuntamente e executado em um contexto compartilhado. Um pod modela um "host lógico" específico do aplicativo. Ele contém um ou mais containers de aplicativo que são acoplados de forma relativamente forte. Em contexto fora da nuvem, os aplicativos executados na mesma máquina física ou virtual são análogos aos aplicativos da nuvem executados no mesmo host lógico.
+
+O contexto compartilhado de um Pod é um conjunto de namespaces, cgroups e potencialmente outras facetas de isolamento do Linux, as mesmas coisas que isolam um contêiner Docker. Dentro do contexto de um pod, os aplicativos individuais podem ter outros subisolamentos aplicados.
+
+Em termos de conceitos do Docker, um Pod é semelhante a um grupo de contêineres do Docker com namespaces compartilhados e volumes de sistema de arquivos compartilhados.
 
 <br /><br /><br />
 
@@ -124,6 +131,12 @@ Uma das qualidades mais apreciadas do docker é que os ambientes são transforma
 
 
 ## `Kubernetes X Openshift`
+
+Kubernetes é o "kernel"
+No CoreOS, considerávamos o Kubernetes como o "kernel" dos sistemas distribuídos. Reconhecemos que um agendamento de tarefas bem projetado, operado em várias máquinas e capaz de reconciliar o estado de cargas de trabalho gerenciadas, promoveria naturalmente a colaboração - da mesma forma como o kernel do Linux fez com o agendamento das cargas de trabalho em um host único. Seguindo essa lógica, sabíamos que as soluções se diferenciariam entre si com base na importância atribuída às preocupações de seus usuários.
+
+
+
 <br /><br /><br />
 
 ## `Observability`
