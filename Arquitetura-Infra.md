@@ -135,7 +135,8 @@ Uma das qualidades mais apreciadas do docker é que os ambientes são transforma
 Kubernetes é o "kernel"
 No CoreOS, considerávamos o Kubernetes como o "kernel" dos sistemas distribuídos. Reconhecemos que um agendamento de tarefas bem projetado, operado em várias máquinas e capaz de reconciliar o estado de cargas de trabalho gerenciadas, promoveria naturalmente a colaboração - da mesma forma como o kernel do Linux fez com o agendamento das cargas de trabalho em um host único. Seguindo essa lógica, sabíamos que as soluções se diferenciariam entre si com base na importância atribuída às preocupações de seus usuários.
 
-
+OpenShift é a distribuição
+Essa é uma diferença importante. A equipe responsável pelo OpenShift produziu uma distribuição do Kubernetes que se concentrava na experiência de desenvolvedores que precisavam criar a próxima geração de aplicações nativas em nuvem. A equipe responsável pelo Tectonic (a distribuição do CoreOS do Kubernetes) se concentrou na experiência de equipes de operações e administradores que precisavam resolver problemas no sistema operacional e no próprio Kubernetes rapidamente. Com a próxima versão do OpenShift 4.0, ofereceremos interfaces para esses dois públicos. Assim, teremos uma plataforma que atenderá a essas necessidades especializadas.
 
 <br /><br /><br />
 
