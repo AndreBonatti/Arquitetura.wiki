@@ -61,21 +61,18 @@ O fluxo de trabalho do git, foi pensado em ser decentralizado e distribuído, po
 > `Modelo equipe` <br />
 > Nesse modelo já temos maior complexidade no projeto, temos as denominações de hotfix "erro ou problema do projeto que esteja em produção e precisa ter correção rápida" essa inclusive por ser de caráter emergencial é única que pode derivar do ramo principal "branch master ou main", e a feature seria uma demanda programada. Nesse modelo por ter uma equipe, acaba demandando trabalho de composição do que vai se tornar a próxima versão e demanda maior possiblidade de erro na hora de gerir esse código, para blindar o que existe em produção, se faz boa prática não pegar nada direto da ramo principal para melhoria e evolução do projeto, criar um ramo secundária "branch develop", onde a equipe vai reunir as partes desenvolvidas, e entregar um possível versão final "release", podemos ver que temos maior complexidade conforme tem mais pessoas envolvidas no mesmo projeto.
 
-<br /><br />
-
+<br /><br /><br />
 ![image](https://user-images.githubusercontent.com/20371636/181769363-ba911e60-1bfb-43d0-9d2f-24aec88f65ca.png)
-
-<br /><br />
+<br /><br /><br />
 
 
 ## `CI/CD`
 
+> CI/CD combina o modelo gestão e planejamento de equipe com entrega do código em no ambiente da empresa seja (desenvolvimento / homologação / produção), a ideia é deixar equalizado e rastreavel a atividade, o desenvolvimento, os testes, até chegar nos ambientes para entrega da nova versão. Com isso ficou mais fácil aplicar o metodologia agile, num ambiente complexo, automatizando os processos para dar mais agilidade ao core business dando maior atratividade e competividade para empresa.
 
-<br /><br />
-
+<br /><br /><br />
 ![image](https://user-images.githubusercontent.com/20371636/181774861-e4516ec4-9a8f-4e95-bea0-2afbe261260d.png)
-
-<br /><br />
+<br /><br /><br />
 
 
 
