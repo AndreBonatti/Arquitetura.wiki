@@ -46,6 +46,38 @@ Arquitetura de microservice é um conceito ligado à arquitetura de uma aplicaç
 ![image](https://user-images.githubusercontent.com/20371636/182240484-7236f18b-e7a3-43e3-9492-dbacfd86f357.png)
 <br /><br /><br />
 
+## `Vantagens e Desvantagens, melhores aplicações para cada`
+
+`Monolíto`
+>Podemos dizer que para um sistema interno de empresa, ou sistema de pequeno porte ou MVP, um monolíto se torna uma solução fácil, rápida e viável.
+
+**Vantagens**:
+Desenvolver: No primeiro momento fácil de contruir e colocar no ar, pois tudo fica concentrado em uma única aplicação;
+Testar: fazer o teste como um todo, a lógica fica concentrado no mesmo código;
+Escalar: até certo ponto é fácil aumentar a demanda de um servidor único á mais fácil escalar, memória, CPU, etc.
+**Desvantagens**:
+Manutenção: Quanto mais cresce, mais difícil manter;
+Alterações: necessário buildar tudo toda vez;
+Código: um erro pode deixar o sistema todo fora do ar;
+Linguagens de programação: sem flexibilidade de linguagem e ou integrações.
+
+<br /><br />
+
+`Microservice`
+>Podemos dizer que para um sistema de alta demanda, com mais equipes de desenvolvimento, com maior complexidade de transações e escalanamento, já pensando em trazer um sistema para utilização de milhares ou milhões de pessoas, tem que pensar em microservice. Pensando nas boas práticas hj de cloud onde temos serverless genéricos escaláveis, precisamos pensar como escalar todo o core business da empresa junto.
+
+**Vantagens**:
+Altamente testável e manutenível: tudo é feito de forma separada e mais rápida;
+Independência e agilidade: os deploys de cada microsserviço são totalmente independentes e mais rápidos;
+Objetividade: a organização é feita de acordo com a organização do produto e do negócio;
+Flexibilidade: é possível dividir em equipes para trabalhar de forma separada e totalmente independente em cada serviço.
+**Desvantagens**:
+Quando a arquitetura do sistema é feita, a divisão dos serviços(ponto de atenção): isso pode fazer com que se leve um pouco mais de tempo para chegar na divisão perfeita, de forma que no futuro a aplicação não sejam vários sistemas monolíticos separados e com funções que até se repetem;
+Há replicação de código de resposta ou de infraestrutura: o que existe de padrão em um serviço provavelmente existirá nos outros serviços também;
+Complexidade no gerenciamento da aplicação: é um ponto a se tomar muito cuidado para que a organização sempre exista mesmo que novas features sejam implementadas no futuro.
+
+<br /><br /><br />
+
 ## `Conceito SOA`
 
 ![image](https://user-images.githubusercontent.com/20371636/181388183-3e09e8d7-70c3-4a55-92ce-e955aa4e71d7.png)
