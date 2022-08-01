@@ -19,20 +19,28 @@
 
 ## `Conceito Monolíto`
 
+Arquitetura Monolítica é um sistema único, não dividido, que roda em um único processo, uma aplicação de software em que diferentes componentes estão ligados a um único programa dentro de uma única plataforma.
+
 ![image](https://user-images.githubusercontent.com/20371636/181387701-947a209a-51de-494e-b484-b7449f67821e.png)
 <br /><br />
 ![image](https://user-images.githubusercontent.com/20371636/181613591-eb393e7e-fb6f-42af-9254-eb0dddba5011.png)
 <br /><br /><br />
 
-
-## `Conceito Microservice`
-<br /><br /><br />
-
-
 ## `Conceito FRONT & BACK`
+
+Devido ao novo conceito de internet, a camada de front e back tiverem que ser unificada para resolver problemas de primordiais como (autenticação autorização) e possíveis ataques de html injection e sql injection através da interface. Acabando toda a lógica e carga e dinamismo de tela estar no backend para garantir todos esses problemas guardando cada usuário em sessões no servidor. Hj com tecnologias é técnicas mais modernas, foi desacoplando partes dos processos para interface para ser mais fluída e não sobrecarregar o processamento em servidores backend. assim começou a separação do que antes era chamada "cliente/servidor" em desktop, foi separado em "front/back" na parte web.
 
 ![image](https://user-images.githubusercontent.com/20371636/181387757-4531c550-a156-4682-8c65-8a7e173ad3c7.png)
 <br /><br />
+
+
+## `Conceito Microservice`
+
+Arquitetura de microservice é um conceito ligado à arquitetura de uma aplicação no qual pequenos serviços autônomos se comunicam usando APIs (Application Programming Interface ou Interface de Programação de Aplicações). Conforme o conceito da internet foi aumentando a quantidade de usuários que interagem no sistema, foi necessário criar novos paradigmas para conseguir da vazão a demandas e "aumentar e ou diminuir" quando não mais necessário, para isso começou a divisão de serviços menores com domínios mais especializados, mais maleáveis e fáceis de dar manutenção olhando por serviço, mas complexo para infraestrutura com muitos mais nós "malhas de apis" e muito mais aplicações, pois agora um pequeno micro serviço pode ter N instancias para dar vazão as requisições.
+
+<br /><br /><br />
+![image](https://user-images.githubusercontent.com/20371636/182240484-7236f18b-e7a3-43e3-9492-dbacfd86f357.png)
+<br /><br /><br />
 ![image](https://user-images.githubusercontent.com/20371636/181613679-e17a453a-c576-48e9-bb24-51540461fbce.png)
 <br /><br /><br />
 
