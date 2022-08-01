@@ -116,6 +116,11 @@ Uma das qualidades mais apreciadas do docker é que os ambientes são transforma
 <br /><br /><br />
 
 
+## `Docker Compose`
+
+<br /><br /><br />
+
+
 ## `Kubernetes X Openshift`
 <br /><br /><br />
 
