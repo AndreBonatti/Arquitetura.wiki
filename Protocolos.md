@@ -1,0 +1,12 @@
+## SOAP
+
+## REST
+
+## GRAPHQL
+
+
+## MENSAGERIAS
+
+### FILA
+
+### TÓPICO
