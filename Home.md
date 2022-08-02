@@ -21,7 +21,6 @@
 * Conceito Monolíto
 * Conceito FRONT & BACK
 * Conceito Microservice
-* Vantagens e Desvantagens, melhores aplicações para cada
 * Conceito Serverless
 * POD
 * Docker
