@@ -23,8 +23,13 @@ Quatro propriedades essenciais definem as transações do banco de dados relacio
 * O isolamento mantém o efeito de uma transação invisível para outras pessoas até ser confirmada, para evitar confusão.
 * A durabilidade garante que as alterações de dados se tornem permanentes quando a transação for confirmada.
 
+## SQL convenções
 
+> Existem vários banco de dados relacionais, cada um tem suas particularidades, mas tem uma convenção de comandos para facilitação dos usuários do banco de dados ou administradores do banco de dados possam manipular e ou utilizar o básico de forma facilitada.
+
+<br /><br />
 ![image](https://user-images.githubusercontent.com/20371636/182420443-5942bd0b-1cd1-48dd-9241-480322d30723.png)
+<br /><br />
 
 DQL: linguagem de consulta de dados
 O DQL (Data Query Language) é o conjunto SQL que define o comando mais popular da linguagem, o SELECT. Esse comando é essencial para que possamos consultar os dados que armazenamos em nosso banco.
