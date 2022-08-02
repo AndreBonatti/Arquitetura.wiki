@@ -51,7 +51,7 @@ O DTL (Data Transaction Language) — também conhecido como TCL (Transaction Co
 ![image](https://user-images.githubusercontent.com/20371636/182422219-2bc01b8b-dfc9-4698-9534-9b54d49e9f9f.png)
 <br /><br />
 
-Link Referencia:
+Referencias
 
 https://www.oracle.com/br/database/what-is-a-relational-database/
 
