@@ -1,5 +1,7 @@
 
-## RDBMS (Relational Database Management System) ou SGBDR (Sistema de Gerencimento de Banco Dados Relacional) 
+## RDBMS (Relational Database Management System)
+
+> RDBMS (Relational Database Management System) ou SGBDR (Sistema de Gerencimento de Banco Dados Relacional) 
 
 > Banco de dados relacionais são baseados no modelo relacional, uma maneira intuitiva e direta de representar dados em tabelas. Em um banco de dados relacional, cada linha na tabela é um registro com uma ID exclusiva chamada chave. As colunas da tabela contêm atributos dos dados e cada registro geralmente tem um valor para cada atributo, facilitando o estabelecimento das relações entre os pontos de dados.
 
