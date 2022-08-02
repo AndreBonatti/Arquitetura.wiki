@@ -24,9 +24,30 @@ Quatro propriedades essenciais definem as transações do banco de dados relacio
 * A durabilidade garante que as alterações de dados se tornem permanentes quando a transação for confirmada.
 
 
+![image](https://user-images.githubusercontent.com/20371636/182420443-5942bd0b-1cd1-48dd-9241-480322d30723.png)
 
+DQL: linguagem de consulta de dados
+O DQL (Data Query Language) é o conjunto SQL que define o comando mais popular da linguagem, o SELECT. Esse comando é essencial para que possamos consultar os dados que armazenamos em nosso banco.
 
+DDL: linguagem de definição de dados
+O DDL (Data Definition Language) é o subconjunto SQL que apresenta comandos usados para gerenciar as estruturas do banco de dados. Com ele, podemos criar, atualizar e remover objetos da base, como tabelas e índices. Os comandos definidos pelo DDL são: CREATE, DROP e ALTER.
+
+DCL: linguagem de controle de dados
+O DCL (Data Control Language) é o subconjunto no qual encontramos comandos para controlar o acesso aos dados da nossa base. Utilizando esse conjunto, conseguimos estabelecer restrições e permissões para quem acessa o banco por meio dos comandos GRANT e REVOKE.
+
+DTL ou TCL: linguagem de transação de dados
+O DTL (Data Transaction Language) — também conhecido como TCL (Transaction Control Language) — é o subconjunto SQL que define comandos que utilizamos quando é necessário gerenciar transações feitas no banco. Isso significa que eles permitem iniciar, confirmar e desfazer determinadas alterações. Os comandos estabelecidos pelo conjunto são COMMIT, BEGIN e ROLLBACK.
+
+<br /><br />
+![image](https://user-images.githubusercontent.com/20371636/182422141-7d6930a9-f4b7-40ec-8348-4abe028a72fa.png)
+<br /><br />
+![image](https://user-images.githubusercontent.com/20371636/182422219-2bc01b8b-dfc9-4698-9534-9b54d49e9f9f.png)
+<br /><br />
 
 Link Referencia:
 
 https://www.oracle.com/br/database/what-is-a-relational-database/
+
+https://www.dataquest.io/blog/sql-commands/
+
+http://fgsl.blogspot.com/2017/02/guia-rapido-de-comandos-sql.html
