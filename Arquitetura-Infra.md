@@ -160,5 +160,10 @@ O benefício abrangente da observabilidade é que, com todas as outras coisas se
 * Ative a correção automatizada e a infraestrutura de aplicativos de autocorreção. Combine observabilidade com recursos de automação e aprendizado de máquina AIOps para prever problemas com base nas saídas do sistema e resolvê-los sem intervenção do gerenciamento.
 
 <br /><br />
-
 ![image](https://user-images.githubusercontent.com/20371636/182257924-a1b1f7ed-9d4b-45f2-963a-e2700f622b36.png)
+<br /><br />
+
+Referencias
+
+https://blog.4linux.com.br/docker-compose-explicado/
+
