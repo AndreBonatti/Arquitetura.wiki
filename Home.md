@@ -7,7 +7,7 @@
 * Arquitetura orientada a eventos “VISÃO SOLUÇÃO”
 <br />
 
-[Sprint, Atividade, Gerenciamento da Entrega](https://github.com/AndreBonatti/Arquitetura/wiki/Sprint,-Atividade,-Gerenciamento-da-Entrega)
+[Sprint, Atividade, Gerenciamento de Entrega](https://github.com/AndreBonatti/Arquitetura/wiki/Sprint,-Atividade,-Gerenciamento-da-Entrega)
 * SCRUM
 * Gestão
 * Descrição da atividade
