@@ -15,6 +15,26 @@
 * CI/CD
 <br />
 
+[Arquitetura Infra](https://github.com/AndreBonatti/Arquitetura/wiki/Arquitetura-Infra)
+
+* Conceito Monolíto
+* Conceito FRONT & BACK
+* Conceito Microservice
+* Vantagens e Desvantagens, melhores aplicações para cada
+* Conceito Serverless
+* POD
+* Docker
+* Docker Compose
+* Kubernetes X Openshift
+* Observability
+<br />
+
+[Banco de Dados Relacionais](https://github.com/AndreBonatti/Arquitetura/wiki/Banco-de-Dados-Relacionais)
+* RDBMS (Relational Database Management System)
+* Modelo relacional e consistência de dados
+* SQL convenções
+<br />
+
 [Arquitetura Java](https://github.com/AndreBonatti/Arquitetura/wiki/Arquitetura-Java)
 
 * Conceito JVM
@@ -41,15 +61,4 @@
 * QUARKUS
 <br />
 
-[Arquitetura Infra](https://github.com/AndreBonatti/Arquitetura/wiki/Arquitetura-Infra)
-
-* Conceito Monolíto
-* Conceito Microservice
-* Conceito FRONT & BACK
-* Conceito SOA
-* Conceito Serverless
-* Docker
-* Kubernetes X Openshift
-* Observability
-<br />
 
