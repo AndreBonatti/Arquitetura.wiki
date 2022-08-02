@@ -25,7 +25,7 @@ Quatro propriedades essenciais definem as transações do banco de dados relacio
 
 ## SQL convenções
 
-> Existem vários banco de dados relacionais, cada um tem suas particularidades, mas tem uma convenção de comandos para facilitação dos usuários do banco de dados ou administradores do banco de dados possam manipular e ou utilizar o básico de forma facilitada.
+> Existem vários banco de dados relacionais opensource (MariaDB, MySQL, PostgreSQL, SQLite, Firebird) e pagos (SQL Server, Oracle, DB2), cada um tem suas particularidades, mas tem uma convenção de comandos para facilitação dos usuários ou administradores do banco de dados possam manipular e utilizar o básico de forma facilitada.
 
 <br /><br />
 ![image](https://user-images.githubusercontent.com/20371636/182420443-5942bd0b-1cd1-48dd-9241-480322d30723.png)
