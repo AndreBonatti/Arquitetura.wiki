@@ -165,5 +165,13 @@ O benefício abrangente da observabilidade é que, com todas as outras coisas se
 
 Referencias
 
+https://www.redhat.com/pt-br/topics/microservices/what-are-microservices
+
+https://www.opus-software.com.br/micro-servicos-arquietura-monolitica/
+
+https://docs.microsoft.com/pt-br/dotnet/architecture/microservices/container-docker-introduction/docker-defined
+
 https://blog.4linux.com.br/docker-compose-explicado/
+
+https://www.gocache.com.br/nao-categorizado/o-que-e-observability/
 
