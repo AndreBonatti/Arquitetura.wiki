@@ -4,14 +4,11 @@ https://start.spring.io/
 
 ![image](https://user-images.githubusercontent.com/20371636/182430602-d76b92ff-ec37-4b31-acb0-464c950c7281.png)
 
-
-
 <br /><br />
 
 ## `QUARKUS`
 
 https://code.quarkus.io/
-
 
 <br /><br />
 
