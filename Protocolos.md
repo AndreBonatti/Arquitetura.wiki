@@ -2,6 +2,8 @@
 
 > O HTTP é um protocolo de comunicação. A definição de comunicação é: "Comunicação consiste na emissão, transmissão e recepção de uma mensagem. Através de métodos convencionais ou não. Por meio da fala ou da escrita, por sinais, signos ou símbolos"
 
+<br />
+
 HTTP foi projetado para ser simples e legível por humanos. As mensagens podem ser lidas e entendidas. Utiliza uma estrutura bem definida, como verbos GET, POST ou substantivos como OPTIONS ou HEAD. A URL indica qual o recurso que deseja obter do servidor. O HEADER e o BODY são informações adicionais para o servidor processar a solicitação.
 
 <br />
@@ -18,11 +20,30 @@ HTTP foi projetado para ser simples e legível por humanos. As mensagens podem s
 * Headers - Os headers entregam informações adicionais para o server.
 * Body - É o conteúdo, geralmente é utilizado em conjunto com os verbos POST, PUT e PATCH.
 
+<br /><br />
+
+![image](https://user-images.githubusercontent.com/20371636/182666201-6af405c0-20a1-4717-b8a6-7df1cd0b0789.png)
+
 <br />
 
 ### Response
 
 > O cliente envia uma Request (requisição) ao servidor. Essa requisição possui todas as informações acerca do que o cliente espera receber de volta. O servidor web ao receber essas informações precisa enviar uma resposta ao cliente, nesse ponto entra a Response. A Response (resposta) nada mais é do que a resposta que o servidor envia ao cliente. Essa resposta pode conter os dados que realmente o cliente esperava receber ou uma resposta informando que alguma coisa deu errado.
+
+<br />
+
+* Status Code - Código de status. O código de status é separado por categorias.
+2xx - Status de sucesso
+3xx - Categoria de redirecionamento
+4xx - Erro no Cliente
+5xx - Erro no server
+* Status Message - A frente do Status Code virá uma breve descrição do que significa o Status Code.
+* Headers - Haverá informações para o Client, por exemplo o formato da resposta, se o conteúdo pode ser cacheado.
+* Body - Opcionalmente, dependendo do tipo de request, haverá no body o conteúdo da resposta.
+
+<br /><br />
+
+![image](https://user-images.githubusercontent.com/20371636/182666315-e7c7efc9-3831-4783-8eca-cf9e81ed8ff6.png)
 
 <br />
 
