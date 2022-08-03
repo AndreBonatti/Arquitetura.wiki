@@ -114,6 +114,19 @@ O cache deve ser mantido e gerenciado pelo Client.
 **Code on demand (opcional)** - o REST permite que a funcionalidades do client seja estendida baixando e executando applets ou scripts.
 
 
+`Idempotência`
+
+> Em matemática e ciência da computação, a idempotência é a propriedade que algumas operações têm de poderem ser aplicadas várias vezes sem que o valor do resultado se altere após a aplicação inicial. — Wikipedia
+
+> Um método HTTP idempotente é um método HTTP que pode ser chamado muitas vezes sem resultados diferentes. Não importa se o método é chamado apenas uma vez ou dez vezes. O resultado deve ser o mesmo. Essencialmente, significa que o resultado de uma solicitação executada com sucesso é independente do número de vezes que ela é executada. Por exemplo, na aritmética, adicionar zero a um número é uma operação idempotente. — W3C
+
+Obs.: Citando sobre métodos seguros e não seguros, seguros são aqueles que não alteram o estado da aplicação e não seguros que podem alterar. Se comparar com banco dados seriam método "transacionais".
+
+![image](https://user-images.githubusercontent.com/20371636/182677906-d52edeb2-77df-4a40-9038-17f13e94ffb8.png)
+
+
+
+
 <br /><br />
 
 `SOAP x REST`
@@ -135,3 +148,5 @@ O cache deve ser mantido e gerenciado pelo Client.
 Referencia
 
 https://www.brunobrito.net.br/padrao-rest/
+
+https://xuenqui.medium.com/idempot%C3%AAncia-uma-boa-pr%C3%A1tica-a-se-utilizar-em-servi%C3%A7os-rest-633c38f4d7c0
