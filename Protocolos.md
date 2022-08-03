@@ -45,7 +45,21 @@ HTTP foi projetado para ser simples e legível por humanos. As mensagens podem s
 
 ![image](https://user-images.githubusercontent.com/20371636/182666315-e7c7efc9-3831-4783-8eca-cf9e81ed8ff6.png)
 
-<br />
+<br /><br />
+
+`Idempotência`
+
+> Em matemática e ciência da computação, a idempotência é a propriedade que algumas operações têm de poderem ser aplicadas várias vezes sem que o valor do resultado se altere após a aplicação inicial. — Wikipedia
+
+> Um método HTTP idempotente é um método HTTP que pode ser chamado muitas vezes sem resultados diferentes. Não importa se o método é chamado apenas uma vez ou dez vezes. O resultado deve ser o mesmo. Essencialmente, significa que o resultado de uma solicitação executada com sucesso é independente do número de vezes que ela é executada. Por exemplo, na aritmética, adicionar zero a um número é uma operação idempotente. — W3C
+
+Obs.: Citando sobre métodos seguros e não seguros, seguros são aqueles que não alteram o estado da aplicação e não seguros que podem alterar. Se comparar com banco dados seriam método "transacionais".
+
+<br /><br />
+
+![image](https://user-images.githubusercontent.com/20371636/182677906-d52edeb2-77df-4a40-9038-17f13e94ffb8.png)
+
+<br /><br />
 
 ## SOAP
 
@@ -64,6 +78,10 @@ Obs.: Apesar de parecer não tem ligação direta nenhuma entre SOA e SOAP, apen
 > Foi a primeira grande geração de integração após abertura das empresas para a internet, ainda utilizado em grandes empresas mas com sistema legados. Novas projetos dificilmente vão começar com o pensando de implementar o SOAP como padrão, por ser verboso, difícil implementar devido as características e definições do protocolo, e o volume/tamanho dos dados trafegados que acaba sendo grande por conta do XML.
 
 ## REST
+
+<br /><br />
+![image](https://user-images.githubusercontent.com/20371636/182678854-7e2b6d03-21dd-4e38-b1f3-58d82434470b.png)
+<br /><br />
 
 > REST é um estilo de arquitetura. Ele fornece padrões para a comunicação entre sistemas. REST não é um padrão exclusivo para HTTP. Na arquitetura REST, os clientes enviam solicitações para recuperar ou modificar recursos e os servidores enviam respostas para essas solicitações.
 
@@ -113,23 +131,14 @@ O cache deve ser mantido e gerenciado pelo Client.
 
 **Code on demand (opcional)** - o REST permite que a funcionalidades do client seja estendida baixando e executando applets ou scripts.
 
-<br /><br />
+<br />
 
-`Idempotência`
-
-> Em matemática e ciência da computação, a idempotência é a propriedade que algumas operações têm de poderem ser aplicadas várias vezes sem que o valor do resultado se altere após a aplicação inicial. — Wikipedia
-
-> Um método HTTP idempotente é um método HTTP que pode ser chamado muitas vezes sem resultados diferentes. Não importa se o método é chamado apenas uma vez ou dez vezes. O resultado deve ser o mesmo. Essencialmente, significa que o resultado de uma solicitação executada com sucesso é independente do número de vezes que ela é executada. Por exemplo, na aritmética, adicionar zero a um número é uma operação idempotente. — W3C
-
-Obs.: Citando sobre métodos seguros e não seguros, seguros são aqueles que não alteram o estado da aplicação e não seguros que podem alterar. Se comparar com banco dados seriam método "transacionais".
+`Documentação SWAGGER`
 
 <br /><br />
 
-![image](https://user-images.githubusercontent.com/20371636/182677906-d52edeb2-77df-4a40-9038-17f13e94ffb8.png)
 
-<br /><br />
-
-`SOAP x REST`
+## `SOAP x REST`
 
 ![image](https://user-images.githubusercontent.com/20371636/182623642-0d76df96-76af-4d9a-a007-abbe1d17b9f5.png)
 
