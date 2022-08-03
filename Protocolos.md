@@ -138,7 +138,7 @@ O cache deve ser mantido e gerenciado pelo Client.
 <br /><br />
 
 
-## `SOAP x REST`
+## SOAP x REST
 
 ![image](https://user-images.githubusercontent.com/20371636/182623642-0d76df96-76af-4d9a-a007-abbe1d17b9f5.png)
 
