@@ -58,8 +58,6 @@ Obs.: Apesar de parecer não tem ligação direta nenhuma entre SOA e SOAP, apen
 <br /><br />
 ![image](https://user-images.githubusercontent.com/20371636/182600356-c0cb38b4-d936-461b-8ebf-d03f38c012cc.png)
 <br /><br />
-`Exemplo`
-<br /><br />
 ![image](https://user-images.githubusercontent.com/20371636/182600378-7d3b8acb-db6d-4084-aa62-c14972c0379e.png)
 <br /><br />
 
