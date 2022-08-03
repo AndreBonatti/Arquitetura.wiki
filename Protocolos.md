@@ -113,6 +113,7 @@ O cache deve ser mantido e gerenciado pelo Client.
 
 **Code on demand (opcional)** - o REST permite que a funcionalidades do client seja estendida baixando e executando applets ou scripts.
 
+<br /><br />
 
 `Idempotência`
 
@@ -122,10 +123,9 @@ O cache deve ser mantido e gerenciado pelo Client.
 
 Obs.: Citando sobre métodos seguros e não seguros, seguros são aqueles que não alteram o estado da aplicação e não seguros que podem alterar. Se comparar com banco dados seriam método "transacionais".
 
+<br /><br />
+
 ![image](https://user-images.githubusercontent.com/20371636/182677906-d52edeb2-77df-4a40-9038-17f13e94ffb8.png)
-
-
-
 
 <br /><br />
 
