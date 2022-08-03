@@ -1,8 +1,34 @@
+## HTTP
+
+> O HTTP é um protocolo de comunicação. A definição de comunicação é: "Comunicação consiste na emissão, transmissão e recepção de uma mensagem. Através de métodos convencionais ou não. Por meio da fala ou da escrita, por sinais, signos ou símbolos"
+
+HTTP foi projetado para ser simples e legível por humanos. As mensagens podem ser lidas e entendidas. Utiliza uma estrutura bem definida, como verbos GET, POST ou substantivos como OPTIONS ou HEAD. A URL indica qual o recurso que deseja obter do servidor. O HEADER e o BODY são informações adicionais para o servidor processar a solicitação.
+
+### Request
+
+> A Request ou requisição traduzindo diretamente para português, é o pedido que um cliente realiza ao servidor. Esse pedido contém uma série de dados que são usados para descrever exatamente o que o cliente precisa. Vamos pensar que um cliente precisa cadastrar um novo produto, ele deve passar todos os dados necessários para o cadastro acontecer de maneira correta, inclusive os dados que foram digitados pelo usuário em um formulário, no caso de uma aplicação web. No navegador toda vez que trocamos de página ou apertamos enter na barra de endereço uma nova request é feita. Independente se estamos apenas pedindo a exibição de uma página, cadastrando um novo recurso, atualizando ou excluindo.
+
+* Method - É o método do HTTP. Abaixo há uma tabela com os métodos mais utilizados.
+* Path - É o endereço do resource que deseja obter.
+* Version of the protocol - Versão do protocolo HTTP. Atualmente o mais comum é o HTTP/1.1. Mas já há a versão 2 do HTTP. Inclusive o GRPC já suporta.
+* Headers - Os headers entregam informações adicionais para o server.
+* Body - É o conteúdo, geralmente é utilizado em conjunto com os verbos POST, PUT e PATCH.
+
+
+
+
+### Response
+
+> O cliente envia uma Request (requisição) ao servidor. Essa requisição possui todas as informações acerca do que o cliente espera receber de volta. O servidor web ao receber essas informações precisa enviar uma resposta ao cliente, nesse ponto entra a Response. A Response (resposta) nada mais é do que a resposta que o servidor envia ao cliente. Essa resposta pode conter os dados que realmente o cliente esperava receber ou uma resposta informando que alguma coisa deu errado.
+
+
+
+
 ## SOAP
 
-Obs.: Apesar de parecer não tem ligação direta nenhuma entre SOA e SOAP, apenas a nomenclatura parecida.
-
 > SOAP (Simple Object Access Protocol) SOAP é um protocolo baseado em XML para troca de informações em um ambiente distribuído. É utilizado para troca de mensagens entre aplicativos distribuidos pela rede. Estes aplicativos, ou “Web services”, possuem uma interface de acesso simples e bem definida "comparado as tecnologias da época". 
+
+Obs.: Apesar de parecer não tem ligação direta nenhuma entre SOA e SOAP, apenas a nomenclatura parecida.
 
 <br /><br />
 `Diagrama protocolo`
@@ -18,6 +44,15 @@ Obs.: Apesar de parecer não tem ligação direta nenhuma entre SOA e SOAP, apen
 
 ## REST
 
+> TEXTÃOO
+
+<br /><br />
+
+`SOAP x REST`
+
+![image](https://user-images.githubusercontent.com/20371636/182623642-0d76df96-76af-4d9a-a007-abbe1d17b9f5.png)
+
+
 ## GRAPHQL
 
 
@@ -26,3 +61,9 @@ Obs.: Apesar de parecer não tem ligação direta nenhuma entre SOA e SOAP, apen
 ### FILA
 
 ### TÓPICO
+
+
+
+Referencia
+
+https://www.brunobrito.net.br/padrao-rest/
