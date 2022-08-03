@@ -87,13 +87,31 @@ O cache deve ser mantido e gerenciado pelo Client.
 
 **Uniform interface** - Este principio é definido por quatro restrições:
 
-Identificar os recursos (URI)
-Manipular recursos através de representações (Verbos HTTP).
-Mensagens auto-descritivas, cada requisição deve conter informações suficientes para o server processar a informação.
-HATEOAS - Hypermedia As The Engine Of Application State. Esta restrição diz que a response deve conter links de conteúdos relacionados ao resource;
+* Identificar os recursos (URI)
+* Manipular recursos através de representações (Verbos HTTP).
+* Mensagens auto-descritivas, cada requisição deve conter informações suficientes para o server processar a informação.
+* HATEOAS - Hypermedia As The Engine Of Application State. Esta restrição diz que a response deve conter links de conteúdos relacionados ao resource;
 
+<br />
 
+```json
 
+{ 
+  "userName": "bruno",
+  "status":"Active",
+  "links": [
+    {"rel":"block", "href":"/users/10/block"},
+    {"rel":"confirm-email", "href":"/users/10/confirm-email"}
+  ]
+}
+
+```
+
+<br />
+
+**Layered system** - O sistema deve ter uma arquitetura em camadas. A camada acima não pode ver além da camada imediatamente abaixo dela.
+
+**Code on demand (opcional)** - o REST permite que a funcionalidades do client seja estendida baixando e executando applets ou scripts.
 
 
 <br /><br />
