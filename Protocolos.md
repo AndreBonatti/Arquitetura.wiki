@@ -76,6 +76,26 @@ REST é o acrônimo de **RE**presentational **S**tate **T**ransfer. Esse padrão
 * Client-server
 * Code on Demand (Opcional)
 
+`Princípios do REST`
+
+**Client-Server** - Separar as responsabilidade do frontend do backend. Esse é um conceito bem comum. Separar o front do back há ganhos significativos em testes, escalabilidade com reflexos até na organização dos times dentro da empresa.
+
+**Stateless** - O servidor não mantém estado. Cada solicitação do client deve conter informações necessárias para o server entender a solicitação. O estado da sessão é mantido inteiramente no client.
+
+**Cacheable**- A resposta de uma solicitação deve implicitamente ou explicitamente informar se o dado pode ser mantido em cache ou não.
+O cache deve ser mantido e gerenciado pelo Client.
+
+**Uniform interface** - Este principio é definido por quatro restrições:
+
+Identificar os recursos (URI)
+Manipular recursos através de representações (Verbos HTTP).
+Mensagens auto-descritivas, cada requisição deve conter informações suficientes para o server processar a informação.
+HATEOAS - Hypermedia As The Engine Of Application State. Esta restrição diz que a response deve conter links de conteúdos relacionados ao resource;
+
+
+
+
+
 <br /><br />
 
 `SOAP x REST`
