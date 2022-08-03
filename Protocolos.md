@@ -32,11 +32,11 @@ HTTP foi projetado para ser simples e legível por humanos. As mensagens podem s
 
 <br />
 
-* Status Code - Código de status. O código de status é separado por categorias.
-2xx - Status de sucesso
-3xx - Categoria de redirecionamento
-4xx - Erro no Cliente
-5xx - Erro no server
+* Status Code - Código de status. O código de status é separado por categorias.<br />
+2xx - Status de sucesso<br />
+3xx - Categoria de redirecionamento<br />
+4xx - Erro no Cliente<br />
+5xx - Erro no server<br />
 * Status Message - A frente do Status Code virá uma breve descrição do que significa o Status Code.
 * Headers - Haverá informações para o Client, por exemplo o formato da resposta, se o conteúdo pode ser cacheado.
 * Body - Opcionalmente, dependendo do tipo de request, haverá no body o conteúdo da resposta.
@@ -67,7 +67,16 @@ Obs.: Apesar de parecer não tem ligação direta nenhuma entre SOA e SOAP, apen
 
 ## REST
 
-> TEXTÃOO
+> REST é um estilo de arquitetura. Ele fornece padrões para a comunicação entre sistemas. REST não é um padrão exclusivo para HTTP. Na arquitetura REST, os clientes enviam solicitações para recuperar ou modificar recursos e os servidores enviam respostas para essas solicitações.
+
+
+REST é o acrônimo de **RE**presentational **S**tate **T**ransfer. Esse padrão é descrito em seis restrições.
+
+* Uniform Interface
+* Stateless
+* Cacheable
+* Client-server
+* Code on Demand (Opcional)
 
 <br /><br />
 
