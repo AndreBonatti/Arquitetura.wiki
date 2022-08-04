@@ -259,7 +259,7 @@ Estabilidade | Menos erros, validação automática e verificação de tipo | Ma
 ![image](https://user-images.githubusercontent.com/20371636/182875058-d0877a78-753b-48b2-bfd0-bae54140d6a9.png)
 <br /><br />
 
-## Comparação entre arquiteturas de API baseadas HTTP
+## Comparação entre arquiteturas de API
 
 <br /><br />
 ![image](https://user-images.githubusercontent.com/20371636/182850850-1c1059d1-80d6-42f5-a840-d0a198408350.png)
