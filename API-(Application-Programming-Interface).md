@@ -1,3 +1,24 @@
+# APIs
+
+> A sigla API deriva da expressão inglesa Application Programming Interface, que traduzida para o português significa: interface de programação de aplicação. 
+
+Nada mais é do que um conjunto de normas, ou seja, um contrato definido entre ambos os sistemas para facilitar a comunicação entre o usuário e o software. Por meio delas é possível obter e enviar dados de uma maneira ágil, simples e segura.
+
+Tipos de API:
+
+Públicas
+Como o próprio nome já diz, as APIs públicas ou abertas ficam disponíveis para todos os usuários que desejarem acessar um sistema.
+
+Privadas
+As APIs internas, também conhecidas como APIs privadas, limitam o seu uso apenas para pessoas autorizadas. Esta interface dá acesso a sistemas e dados internos, e são mais utilizadas em ambientes empresariais para estimular a produtividade, integrar diferentes departamentos e aumentar a comunicação interna.
+
+Parceiros
+Usadas para facilitar a integração e a comunicação entre parceiros de negócios, as principais vantagens de usar essas APIs são: mais chance de expandir o negócio por meio de parcerias, mais controle sobre quem utiliza o sistema, assim como elevar o nível de sistemas existentes e monetizar os dados adquiridos.
+
+Compostas
+As APIs compostas combinam várias informações e sistemas, e são mais usadas em arquiteturas de microsserviços, onde o usuário terá acesso a diferentes dados para executar uma tarefa. O uso dessas APIs pode auxiliar na redução da carga horária de colaboradores e, inclusive, melhorar a performance do aplicativo.
+
+
 ## HTTP
 
 > O HTTP é um protocolo de comunicação. A definição de comunicação é: "Comunicação consiste na emissão, transmissão e recepção de uma mensagem. Através de métodos convencionais ou não. Por meio da fala ou da escrita, por sinais, signos ou símbolos"
