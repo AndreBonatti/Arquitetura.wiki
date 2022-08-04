@@ -1,4 +1,4 @@
-# APIs
+## APIs
 
 > A sigla API deriva da expressão inglesa Application Programming Interface, que traduzida para o português significa: interface de programação de aplicação. 
 
