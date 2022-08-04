@@ -215,7 +215,7 @@ Arqutitetura:
 Abordagens de uso, BFF (back for front), com integração com outros sistemas em rest:
 
 <br /><br />
-![image](https://user-images.githubusercontent.com/20371636/182849842-ff9d6555-a925-466a-87c2-8441c7e6781f.png)
+![image](https://user-images.githubusercontent.com/20371636/182875355-43f846b7-39da-40a9-98ae-b588821926be.png)
 <br /><br />
 
 
@@ -256,10 +256,8 @@ Opção de cache da web | Só com bibliotecas | Sim
 Estabilidade | Menos erros, validação automática e verificação de tipo | Mais adequado para consultas complexas
 
 <br /><br />
-
-![image](https://user-images.githubusercontent.com/20371636/182849540-e85caffe-5426-4f4c-9aaf-dded46b61cdd.png)
+![image](https://user-images.githubusercontent.com/20371636/182875058-d0877a78-753b-48b2-bfd0-bae54140d6a9.png)
 <br /><br />
-
 
 ## Comparação entre arquiteturas de API baseadas HTTP
 
