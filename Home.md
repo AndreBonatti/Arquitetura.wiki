@@ -67,3 +67,6 @@
 <br />
 
 [Mensageria](https://github.com/AndreBonatti/Arquitetura/wiki/Mensageria)
+
+* EM ANDAMENTO
+<br />
