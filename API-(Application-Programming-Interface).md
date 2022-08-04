@@ -260,14 +260,6 @@ Estabilidade | Menos erros, validação automática e verificação de tipo | Ma
 <br /><br />
 
 
-## MENSAGERIAS
-
-### FILA
-
-### TÓPICO
-
-
-
 Referencia
 
 https://www.brunobrito.net.br/padrao-rest/
