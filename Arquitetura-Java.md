@@ -23,6 +23,32 @@
 
 <br/><br/>
 
+## Convenções nomenclatura Java
+
+Java adota como padrão o CamelCase: (https://pt.wikipedia.org/wiki/CamelCase)
+- Classe: UpperCamelCase, ex.: 
+```java
+// incorreto
+  commonproperties.java
+// correto
+  CommonProperties.java
+```
+- Variável: lowerCamelCase, ex.:
+```java
+// incorreto
+  public String NoPessoa;
+// correto
+  public String noPessoa;
+```
+- Constantes: UpperCase, ex.: 
+```java
+// incorreto
+  public static final String paramAccountId;
+// correto explicitar bem a nomenclatura e colocar tudo em caixa alto
+  public static final String PARAM_ACCOUNT_ID;
+```
+<br />
+
 
 ## `Conceito Orientação Objeto`
 
@@ -243,6 +269,8 @@ public class ContaPoupanca extends Conta {
 ```
 
 <br />
+
+
 
 ## `String, StringBuffer e StringBuilder`
 
