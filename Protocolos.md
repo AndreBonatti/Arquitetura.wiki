@@ -61,6 +61,10 @@ Obs.: Citando sobre métodos seguros e não seguros, seguros são aqueles que n�
 
 <br /><br />
 
+## RPC
+
+<br /><br /><br /><br />
+
 ## SOAP
 
 > SOAP (Simple Object Access Protocol) SOAP é um protocolo baseado em XML para troca de informações em um ambiente distribuído. É utilizado para troca de mensagens entre aplicativos distribuidos pela rede. Estes aplicativos, ou “Web services”, possuem uma interface de acesso simples e bem definida "comparado as tecnologias da época". 
@@ -166,6 +170,74 @@ O Swagger permite criar a documentação da API de 3 formas:
 
 ## GRAPHQL
 
+GraphQL se refere a uma linguagem de consulta e tempo de execução para interfaces de programação de aplicativos, conhecidas por fornecer aos usuários os dados precisos que procuram. GraphQL permite que os desenvolvedores criem APIs flexíveis e rápidas e pode ser implantado em um ambiente de desenvolvimento integrado conhecido como GraphiQL. GraphQL é amplamente considerado uma alternativa viável ao REST. Os desenvolvedores que usam GraphQL podem criar solicitações capazes de buscar dados de várias fontes em uma chamada de API.
+
+Os usuários do GraphQL podem adicionar ou remover campos em uma API sem fazer nenhuma alteração nas consultas existentes. Os usuários podem usar seus métodos de desenvolvimento de API escolhidos e confiar no GraphQL para manter a funcionalidade desejada para os clientes.
+
+Arqutitetura:
+
+<br /><br />
+![image](https://user-images.githubusercontent.com/20371636/182850372-5df733ea-8123-488a-968f-028fdcdf7b30.png)
+<br /><br />
+
+
+Abordagens de uso, BFF (back for front), sistemas em rest
+
+<br /><br />
+![image](https://user-images.githubusercontent.com/20371636/182849842-ff9d6555-a925-466a-87c2-8441c7e6781f.png)
+<br /><br />
+
+
+
+
+## GraphQL x REST 
+
+Diferenças:
+
+`Códigos de status HTTP`
+O código de status comum para cada solicitação, erro ou sucesso GraphQL é 200. É bastante diferente das APIs REST, onde diferentes códigos de status apontam para diferentes respostas, ou seja, 200, 400 e 401 representam sucesso, solicitação incorreta e não autorizado, respectivamente.
+
+`Monitoramento`
+O monitoramento é mais conveniente com códigos de status HTTP e APIs REST. Executar uma verificação de saúde em um determinado endpoint dá aos usuários uma ideia do status do tempo de atividade da API. Por exemplo, um código de status 200 significa que uma API está em execução. Isso é um grande contraste com o GraphQL, já que a análise do corpo de resposta deve ser realizada por meio de uma ferramenta de monitoramento para detectar possíveis erros que estão sendo retornados.
+
+`Cache`
+Na API REST, é possível armazenar em cache todos os terminais GET do lado do servidor com uma rede de entrega de conteúdo. Os endpoints são armazenados em cache por navegadores e marcados para chamadas regulares no futuro. GraphQL não é compatível com as especificações HTTP e é disponibilizado por meio de um único terminal. Como resultado, as consultas não são armazenadas em cache de maneira semelhante às APIs REST.
+
+`Schema`
+APIs REST não dependem de sistemas de tipo de um esquema. Por outro lado, GraphQL usa um sistema de tipos para criar definições de API. Os campos mapeados para tipos definem um esquema, que é um acordo de classificação entre cliente e servidor.
+
+<br />
+
+  | GraphQL | REST
+-- | -- | --
+Tecnologia | Nova | Madura
+Ideal para | Apps maiores | Apps pequenos e medios
+Arquitetura | Arquitetura orientada para o cliente | Arquitetura baseada em servidor
+Operacoes | Mutation, query, subscription | CRUD
+Vantagens | Sem overfetching | Os dados não estão vinculados a recursos ou métodos
+Tipo de organização | Schema | Endpoints
+Data fetching | Chamada de API única para busca de dados específicos | Várias chamadas de API com dados fixos
+Comunidade | Crescendo | Grande
+Performance | Desempenho rápido | Mais tempo necessário para várias chamadas
+Velocidade de desenvolvimento | Desenvolvimento rápido | Desempenho lento
+Complexidade de aprendizagem | Alta | Baixa
+Autodocumentado | Sim | Nao
+Opção de upload de arquivo | Nao | Sim
+Opção de cache da web | Só com bibliotecas | Sim
+Estabilidade | Menos erros, validação automática e verificação de tipo | Mais adequado para consultas complexas
+
+<br /><br />
+
+![image](https://user-images.githubusercontent.com/20371636/182849540-e85caffe-5426-4f4c-9aaf-dded46b61cdd.png)
+<br /><br />
+
+
+## Comparação entre arquiteturas de API baseadas HTTP
+
+<br /><br />
+![image](https://user-images.githubusercontent.com/20371636/182850850-1c1059d1-80d6-42f5-a840-d0a198408350.png)
+<br /><br />
+
 
 ## MENSAGERIAS
 
@@ -180,3 +252,9 @@ Referencia
 https://www.brunobrito.net.br/padrao-rest/
 
 https://xuenqui.medium.com/idempot%C3%AAncia-uma-boa-pr%C3%A1tica-a-se-utilizar-em-servi%C3%A7os-rest-633c38f4d7c0
+
+http://www2.decom.ufop.br/terralab/documentando-sua-api-rest-com-swagger/
+
+https://blog.back4app.com/pt/graphql-vs-rest-quais-sao-as-diferencas/
+
+https://alisonmiazaki.medium.com/graphql-rest-rpc-e-soap-79a361e1a59e
