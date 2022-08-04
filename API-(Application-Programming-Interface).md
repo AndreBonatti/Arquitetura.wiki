@@ -111,8 +111,9 @@ As especificações de serviço web comuns incluem:
 
 ## REST
 
-<br /><br />
 ![image](https://user-images.githubusercontent.com/20371636/182678854-7e2b6d03-21dd-4e38-b1f3-58d82434470b.png)
+<br /><br />
+![image](https://user-images.githubusercontent.com/20371636/182859172-315a84ad-f8f5-48e4-b595-6b7e11b5856d.png)
 <br /><br />
 
 > REST é um estilo de arquitetura. Ele fornece padrões para a comunicação entre sistemas. REST não é um padrão exclusivo para HTTP. Na arquitetura REST, os clientes enviam solicitações para recuperar ou modificar recursos e os servidores enviam respostas para essas solicitações. Suporta diversos formatos de entrada ou saída de dados na especificação rest como: HTML, XML, texto simples e JSON, o mais comum e utilizado é o json.
@@ -187,9 +188,7 @@ O Swagger permite criar a documentação da API de 3 formas:
 
 3- Codegen: Converte todas as anotações contidas no código fonte das APIs REST em documentação.
 
-
 <br /><br />
-
 
 ## SOAP x REST
 
@@ -198,6 +197,8 @@ O Swagger permite criar a documentação da API de 3 formas:
 ![image](https://user-images.githubusercontent.com/20371636/182856913-eca1b4ac-6d8d-41df-b1b7-12da14cb8a96.png)
 <br /><br />
 
+![image](https://user-images.githubusercontent.com/20371636/182858638-c4be264d-a2b5-41a6-bc8a-fef0181e4a70.png)
+<br /><br />
 
 ## GRAPHQL
 
@@ -211,14 +212,11 @@ Arqutitetura:
 ![image](https://user-images.githubusercontent.com/20371636/182850372-5df733ea-8123-488a-968f-028fdcdf7b30.png)
 <br /><br />
 
-
-Abordagens de uso, BFF (back for front), sistemas em rest
+Abordagens de uso, BFF (back for front), com integração com outros sistemas em rest:
 
 <br /><br />
 ![image](https://user-images.githubusercontent.com/20371636/182849842-ff9d6555-a925-466a-87c2-8441c7e6781f.png)
 <br /><br />
-
-
 
 
 ## GraphQL x REST 
@@ -283,3 +281,5 @@ https://blog.back4app.com/pt/graphql-vs-rest-quais-sao-as-diferencas/
 https://alisonmiazaki.medium.com/graphql-rest-rpc-e-soap-79a361e1a59e
 
 https://kenzie.com.br/blog/o-que-e-api
+
+https://jelvix.com/blog/rest-vs-soap
