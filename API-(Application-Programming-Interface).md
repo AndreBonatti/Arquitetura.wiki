@@ -92,6 +92,13 @@ Obs.: Citando sobre métodos seguros e não seguros, seguros são aqueles que n�
 
 Obs.: Apesar de parecer não tem ligação direta nenhuma entre SOA e SOAP, apenas a nomenclatura parecida.
 
+As especificações de serviço web comuns incluem:
+
+* Segurança de serviços web (WS-Security): padroniza como as mensagens são protegidas e transferidas por meio de identificadores exclusivos chamados de tokens.
+* WS-ReliableMessaging: padroniza o processamento de erros entre as mensagens transferidas por uma infraestrutura de TI não confiável.
+* Endereçamento de serviços web (WS-Addressing): empacota informações de roteamento como metadados em cabeçalhos SOAP, em vez de armazená-las em camadas mais a fundo na rede.
+* Linguagem de descrição de serviços web (WSDL): descreve a atividade de um serviço web e onde ele é iniciado e finalizado.
+
 <br /><br />
 `Diagrama protocolo`
 <br /><br />
@@ -108,8 +115,8 @@ Obs.: Apesar de parecer não tem ligação direta nenhuma entre SOA e SOAP, apen
 ![image](https://user-images.githubusercontent.com/20371636/182678854-7e2b6d03-21dd-4e38-b1f3-58d82434470b.png)
 <br /><br />
 
-> REST é um estilo de arquitetura. Ele fornece padrões para a comunicação entre sistemas. REST não é um padrão exclusivo para HTTP. Na arquitetura REST, os clientes enviam solicitações para recuperar ou modificar recursos e os servidores enviam respostas para essas solicitações.
-
+> REST é um estilo de arquitetura. Ele fornece padrões para a comunicação entre sistemas. REST não é um padrão exclusivo para HTTP. Na arquitetura REST, os clientes enviam solicitações para recuperar ou modificar recursos e os servidores enviam respostas para essas solicitações. Suporta diversos formatos de entrada ou saída de dados na especificação rest como: HTML, XML, texto simples e JSON, o mais comum e utilizado é o json.
+<br />
 
 REST é o acrônimo de **RE**presentational **S**tate **T**ransfer. Esse padrão é descrito em seis restrições.
 
@@ -186,7 +193,10 @@ O Swagger permite criar a documentação da API de 3 formas:
 
 ## SOAP x REST
 
-![image](https://user-images.githubusercontent.com/20371636/182623642-0d76df96-76af-4d9a-a007-abbe1d17b9f5.png)
+<br /><br />
+
+![image](https://user-images.githubusercontent.com/20371636/182856913-eca1b4ac-6d8d-41df-b1b7-12da14cb8a96.png)
+<br /><br />
 
 
 ## GRAPHQL
