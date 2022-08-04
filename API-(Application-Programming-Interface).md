@@ -271,3 +271,5 @@ http://www2.decom.ufop.br/terralab/documentando-sua-api-rest-com-swagger/
 https://blog.back4app.com/pt/graphql-vs-rest-quais-sao-as-diferencas/
 
 https://alisonmiazaki.medium.com/graphql-rest-rpc-e-soap-79a361e1a59e
+
+https://kenzie.com.br/blog/o-que-e-api
