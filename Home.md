@@ -1,3 +1,5 @@
+> O foco é externalização de conhecimento, através da documentação, sobre os aprendizados de carreira na área da TI.
+
 [Arquitetura Software](https://github.com/AndreBonatti/Arquitetura/wiki/Arquitetura-Software)
 
 * Domain Driver Design - DDD | “VISÃO GESTÃO” (Eric Evans)
