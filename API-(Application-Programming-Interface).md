@@ -311,6 +311,7 @@ https://alisonmiazaki.medium.com/graphql-rest-rpc-e-soap-79a361e1a59e
 
 http://penta2.ufrgs.br/rc952/trab1/rpc.html
 
+
 https://kenzie.com.br/blog/o-que-e-api
 
 https://jelvix.com/blog/rest-vs-soap
