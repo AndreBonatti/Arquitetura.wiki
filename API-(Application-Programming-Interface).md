@@ -85,33 +85,28 @@ Obs.: Citando sobre métodos seguros e não seguros, seguros são aqueles que n�
 ## RPC
 
 > O RPC (Remote Procedure Call) define um protocolo para execução remota de procedures em computadores ligados em rede. O protocolo RPC pode ser implementado sobre diferentes protocolos de transporte. Não cabe ao RPC especificar como a mensagem é enviada de um processo para outro, mas somente especificá-la (com XDR) e interpretá-la. A sua implementação depende, portanto, de sobre qual protocolo de transporte vai operar.
-sobre TCP Não é necessário preocupar-se com time-outs, retransmissões, duplicatas.
 
-sobre UDP é necessário preocupar-se com time-outs, retransmissões, duplicatas.
-Uma mensagem RPC tem três campos inteiros:
-Remote Program Number;
-Remote Program Version Number;
-Remote Procedure Number.
-Além, é claro, dos parâmetros específicos à chamada. A operação do RPC pode ser descrita nos seguintes passos:
-Coleta os dados dos parâmetros;
-Forma a mensagem;
-Envia a mensagem;
-Espera a resposta;
-Devolve a resposta através dos parâmetros.
-Pode ser mantida a analogia entre chamadas remotas e as chamadas locais com as seguintes ressalvas:
-Manipulação de Erros Falhas no servidor remoto ou na rede devem ser explicitamente manipuladas quando usamos RPC;
+O modelo de Chamada Remota de Procedimento é similar ao modelo de chamadas locais de procedimentos, no qual a rotina que invoca o procedimento coloca os argumentos em uma área de memória bem conhecida e transfere o controle para o procedimento em execução, que lê os argumentos e os processa. Em algum momento, a rotina retoma o controle, extraindo o resultado da execução de uma área bem conhecida da memória. Após isso, a rotina prossegue com a execução normal.
 
-Variáveis Globais Como o servidor não tem acesso ao lado cliente ( a seu espaço de endereçamento), não podemos usar variáveis globais, somente parâmetros.
+No modelo RPC, o processo de invocação ocorre de maneira similar. Uma Thread é responsável pelo controle de dois processos: invocador e servidor. O processo invocador primeiro manda uma mensagem para o processo servidor e aguarda (autobloqueia) uma mensagem de resposta. A mensagem de invocação contém os parâmetros do procedimento e a mensagem de resposta contém o resultado da execução do procedimento. Uma vez que a mensagem de resposta é recebida, os resultados da execução do procedimento são coletados e a execução do invocador prossegue.
 
-Performance Chamadas remotas operam normalmente a uma ou mais ordens de magnitude mais lentamente.
-Autenticação Pelo fato das chamadas remotas trafegarem sobre redes inseguras, a autenticação das mensagem pode (deve) ser necessária.
+Do lado do servidor, um processo permanece em espera até a chegada de uma mensagem de invocação. Quando uma mensagem de invocação é recebida, o servidor extrai os parâmetros, processa-os e produz os resultados, que são enviados na mensagem de resposta. O servidor, então, volta a esperar por uma nova mensagem de invocação.
 
-`**Implementações:**`
+Uma chamada remota de procedimento difere das chamadas locais em alguns pontos:
+
+* Tratamento de erros: falhas do servidor ou da rede devem ser tratadas.
+* Variáveis globais e efeitos colaterais: Uma vez que o servidor não possui acesso ao espaço de endereços do cliente, argumentos protegidos não podem ser passados como variáveis globais ou retornados.
+* Desempenho: chamadas remotas geralmente operam a velocidades inferiores em uma ou mais ordens de grandeza em relação às chamadas locais.
+* Autenticação: uma vez que chamadas remotas de procedimento podem ser transportadas em redes sem segurança, autenticação pode ser necessário.
+
+Do lado do servidor, um processo permanece em espera até a chegada de uma mensagem de invocação. Quando uma mensagem de invocação é recebida, o servidor extrai os parâmetros, processa-os e produz os resultados, que são enviados na mensagem de resposta. O servidor, então, volta a esperar por uma nova mensagem de invocação.
+`Implementações:`
 * CORBA — padrão RPC independente de plataforma
 * Sun RPC — RPC para as plataformas Unix e Linux
 * DCOM — RPC para Windows
 * RMI — RPC para Java
 * SOAP — padrão RPC para web service
+* gRPC — Google Remote Procedure Call
 
 <br /><br />
 ![image](https://user-images.githubusercontent.com/20371636/183304263-8fc17d62-d4f6-4307-a24f-b89749694443.png)
@@ -311,6 +306,7 @@ https://alisonmiazaki.medium.com/graphql-rest-rpc-e-soap-79a361e1a59e
 
 http://penta2.ufrgs.br/rc952/trab1/rpc.html
 
+https://pt.wikipedia.org/wiki/Chamada_de_procedimento_remoto
 
 https://kenzie.com.br/blog/o-que-e-api
 
