@@ -65,8 +65,17 @@
 
 [API (Application Programming Interface)](https://github.com/AndreBonatti/Arquitetura/wiki/API-(Application-Programming-Interface))
 
-* EM ANDAMENTO
-<br />
+* APIs
+* HTTP
+  * Request
+  * Response
+* RPC
+* SOAP
+* REST
+* SOAP x REST
+* GRAPHQL
+* GraphQL x REST
+* Comparação entre arquiteturas de API
 
 [Mensageria](https://github.com/AndreBonatti/Arquitetura/wiki/Mensageria)
 
