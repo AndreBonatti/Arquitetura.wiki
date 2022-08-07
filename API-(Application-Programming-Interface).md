@@ -100,7 +100,9 @@ Uma chamada remota de procedimento difere das chamadas locais em alguns pontos:
 * Autenticação: uma vez que chamadas remotas de procedimento podem ser transportadas em redes sem segurança, autenticação pode ser necessário.
 
 Do lado do servidor, um processo permanece em espera até a chegada de uma mensagem de invocação. Quando uma mensagem de invocação é recebida, o servidor extrai os parâmetros, processa-os e produz os resultados, que são enviados na mensagem de resposta. O servidor, então, volta a esperar por uma nova mensagem de invocação.
+
 `Implementações:`
+
 * CORBA — padrão RPC independente de plataforma
 * Sun RPC — RPC para as plataformas Unix e Linux
 * DCOM — RPC para Windows
