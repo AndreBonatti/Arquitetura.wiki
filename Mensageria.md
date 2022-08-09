@@ -32,10 +32,10 @@ Uma Message(mensagem) é nada mais que os dados enviados pela sua aplicação. F
 
 Tipos de propagação de mensagem:
 
-* Direct: The message is routed to the queues whose binding key exactly matches the routing key of the message. For example, if the queue is bound to the exchange with the binding key pdfprocess, a message published to the exchange with a routing key pdfprocess is routed to that queue.
-* Fanout: A fanout exchange routes messages to all of the queues bound to it.
-* Topic: The topic exchange does a wildcard match between the routing key and the routing pattern specified in the binding.
-* Headers: Headers exchanges use the message header attributes for routing.
+* Direct: A mensagem é roteada para as filas cuja chave de ligação corresponde exatamente à chave de roteamento da mensagem. Por exemplo, se a fila estiver 
+* Fanout: Uma troca de fanout roteia mensagens para todas as filas vinculadas a ela (Broadcast).
+* Topic: A troca de tópicos faz uma correspondência curinga entre a chave de roteamento e o padrão de roteamento especificado na ligação.
+* Headers: As trocas de cabeçalhos usam os atributos do cabeçalho da mensagem para roteamento.
 
 ![image](https://user-images.githubusercontent.com/20371636/183744172-e280f02f-feda-46d1-82e6-08d6e5edd6a9.png)
 
@@ -43,18 +43,25 @@ Tipos de propagação de mensagem:
 
 Conceitos envolvidos no RabbitMQ:
 
-* Producer: Application that sends the messages.
-* Consumer: Application that receives the messages.
-* Queue: Buffer that stores messages.
-* Message: Information that is sent from the producer to a consumer through RabbitMQ.
-* Connection: A TCP connection between your application and the RabbitMQ broker.
-* Channel: A virtual connection inside a connection. When publishing or consuming messages from a queue - it's all done over a channel.
-* Exchange: Receives messages from producers and pushes them to queues depending on rules defined by the exchange type. To receive messages, a queue needs to be bound to at least one exchange.
-* Binding: A binding is a link between a queue and an exchange.
-* Routing key: A key that the exchange looks at to decide how to route the message to queues. Think of the routing key like an address for the message.
-* AMQP: Advanced Message Queuing Protocol is the protocol used by RabbitMQ for messaging.
-* Users: It is possible to connect to RabbitMQ with a given username and password. Every user can be assigned permissions such as rights to read, write and configure privileges within the instance. Users can also be assigned permissions for specific virtual hosts.
-* Vhost, virtual host: Provides a way to segregate applications using the same RabbitMQ instance. Different users can have different permissions to different vhost and queues and exchanges can be created, so they only exist in one vhost.
+* Producer: Aplicativo que envia as mensagens.
+* Consumer: Aplicativo que recebe as mensagens.
+* Queue: Buffer que armazena mensagens.
+* Message: Informação que é enviada do produtor para um consumidor através do RabbitMQ.
+* Connection: Uma conexão TCP entre seu aplicativo e o broker RabbitMQ.
+* Channel: Uma conexão virtual dentro de uma conexão. Ao publicar ou consumir mensagens de uma fila - tudo é feito em um canal.
+* Exchange: Recebe mensagens de produtores e as envia para filas dependendo das regras definidas pelo tipo de troca. Para receber mensagens, uma fila precisa estar vinculada a pelo menos uma troca.
+* Binding: Uma ligação é um link entre uma fila e uma troca.
+* Routing key: Uma chave que a central analisa para decidir como encaminhar a mensagem para as filas. Pense na chave de roteamento como um endereço para a mensagem.
+* AMQP: Advanced Message Queuing Protocol é o protocolo usado pelo RabbitMQ para mensagens.
+* Users: É possível se conectar ao RabbitMQ com um determinado nome de usuário e senha. Cada usuário pode receber permissões, como direitos de leitura, gravação e configuração de privilégios na instância. Os usuários também podem receber permissões para hosts virtuais específicos.
+* Vhost, host virtual: Fornece uma maneira de segregar aplicativos usando a mesma instância do RabbitMQ. Diferentes usuários podem ter diferentes permissões para diferentes vhosts e filas e trocas podem ser criadas, então elas só existem em um vhost.
+
+
+<br />
+
+Aplicação de gerenciador RabbitMQ https://www.rabbitmq.com/management.html
+
+![image](https://user-images.githubusercontent.com/20371636/183750715-532f3977-f7fa-4659-b88b-6184dd50f99e.png)
 
 
 <br />
