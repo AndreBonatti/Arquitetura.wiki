@@ -79,5 +79,9 @@
 
 [Mensageria](https://github.com/AndreBonatti/Arquitetura/wiki/Mensageria)
 
-* EM ANDAMENTO
+* Mensagerias
+  * Fila
+  * Tópico
+* Kafka x RabbitMQ
+
 <br />
