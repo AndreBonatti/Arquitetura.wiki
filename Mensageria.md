@@ -30,11 +30,71 @@ Uma Message(mensagem) é nada mais que os dados enviados pela sua aplicação. F
 
 <br />
 
+Tipos de propagação de mensagem:
+
+* Direct: The message is routed to the queues whose binding key exactly matches the routing key of the message. For example, if the queue is bound to the exchange with the binding key pdfprocess, a message published to the exchange with a routing key pdfprocess is routed to that queue.
+* Fanout: A fanout exchange routes messages to all of the queues bound to it.
+* Topic: The topic exchange does a wildcard match between the routing key and the routing pattern specified in the binding.
+* Headers: Headers exchanges use the message header attributes for routing.
+
+![image](https://user-images.githubusercontent.com/20371636/183744172-e280f02f-feda-46d1-82e6-08d6e5edd6a9.png)
+
+<br />
+
+Conceitos envolvidos no RabbitMQ:
+
+* Producer: Application that sends the messages.
+* Consumer: Application that receives the messages.
+* Queue: Buffer that stores messages.
+* Message: Information that is sent from the producer to a consumer through RabbitMQ.
+* Connection: A TCP connection between your application and the RabbitMQ broker.
+* Channel: A virtual connection inside a connection. When publishing or consuming messages from a queue - it's all done over a channel.
+* Exchange: Receives messages from producers and pushes them to queues depending on rules defined by the exchange type. To receive messages, a queue needs to be bound to at least one exchange.
+* Binding: A binding is a link between a queue and an exchange.
+* Routing key: A key that the exchange looks at to decide how to route the message to queues. Think of the routing key like an address for the message.
+* AMQP: Advanced Message Queuing Protocol is the protocol used by RabbitMQ for messaging.
+* Users: It is possible to connect to RabbitMQ with a given username and password. Every user can be assigned permissions such as rights to read, write and configure privileges within the instance. Users can also be assigned permissions for specific virtual hosts.
+* Vhost, virtual host: Provides a way to segregate applications using the same RabbitMQ instance. Different users can have different permissions to different vhost and queues and exchanges can be created, so they only exist in one vhost.
+
+
+<br />
+
 ![image](https://user-images.githubusercontent.com/20371636/183740128-89ceabaf-6320-458c-a764-3fbf9d41f566.png)
 
 <br />
 
 ### TÓPICO
+
+o que é Apache Kafka
+
+O Apache Kafka é uma plataforma de software de código fonte aberto para processamento de fluxo de mensagens escrita em Scala com Java. Entre as vantagens da plataforma podemos enfatizar sua forma de unificar os seus componentes e Plugins externos, baixa latência e alto rendimento se aproximando e muito do Feed de dados em tempo real.
+
+Conceitos envolvidos no Kafka:
+
+* Mensagens – Entenda por mensagens toda a informação que trafega sobre o Apache Kafka, seja uma frase, uma palavra, um array de bytes etc..
+* Streaming – O Streaming aplicado nesta plataforma se trata de todo fluxo de uma mensagem até a captura pelo Apache Kafka e o consumo desta mensagem, onde temos o seguinte cenário: Ator -> Ação -> Gera x mensagens, ou seja, um fluxo de pedido por exemplo: Operador de caixa->Criação->Pedido e deste fluxo pode existir uma serie de mensagens.
+* Tópico – Um tópico é uma forma de rotular ou categorizar uma mensagem, imagine um armário com 10 gavetas, cada gaveta pode ser um tópico e o armário é a plataforma Apache Kafka, portanto alem de categorizar ele agrupa as mensagens, uma outra analogia melhor sobre o tópico seria tabelas em banco de dados relacionais.
+* Producer – O producer ou produtor é quem se conecta a uma plataforma de mensagens e envia uma ou mais mensagens para um tópico especifico.
+* Consumer – O consumer ou consumidor é quem se conecta a uma plataforma de mensagens e consome uma ou mais mensagens de um tópico especifico.
+* Broker – O conceito de broker na plataforma do Kafka é nada mais do que praticamente o proprio Kafka, ele é quem gerencia os tópicos, define a forma de armazenamento das mensagens, logs etc.
+* Cluster – O conceito de cluster é nada mais do que um conjunto de Brokers que se comunicam entre si ou não para uma melhor escalabilidade e tolerância a falhas.
+* Log file – Cada tópico armazena seus registros em um formato de log, ou seja, de forma estrutura e sequencial, o log file portanto são os arquivos que contem a informação de um tópico.
+* Partitions – As partitions ou partições como o próprio nome disse é a camada de partição das mensagens dentro de um tópico, este particionamento garante a elasticidade, tolerância a falha e escalabilidade do Apache Kafka, portanto cada tópico pode ter varias partições em diferentes localidades.
+* Replicas – As replicas são como partições das partições, elas tem o mesmo papel da partição mas como uma forma de redundância de determinada partição, portanto as partições Kafka são altamente disponíveis e replicadas, quando os dados do fluxo são persistentes no Kafka, eles ficam disponíveis mesmo que o aplicativo falhe
+* Segmentos – Os segmentos ficam dentro das partições e segmentam as informações contidas nos logs files daquela partição, todo tópico possui sua partição e sua segmentação, a segmentação serve para gerenciar a ordenação da informação do log file bem como o tempo que ela ira ficar persistida.
+
+
+<br />
+
+![image](https://user-images.githubusercontent.com/20371636/183740802-e8e0a8a4-0b96-472b-930e-abcaf37347a2.png)
+
+<br />
+
+![image](https://user-images.githubusercontent.com/20371636/183742914-1d5d3fd6-613d-4ab9-87e7-06469883df47.png)
+
+<br />
+
+![image](https://user-images.githubusercontent.com/20371636/183743171-0dff1ac3-eaa0-4a38-92d0-f8365bf8e4e6.png)
 
 <br />
 
@@ -42,9 +102,6 @@ Uma Message(mensagem) é nada mais que os dados enviados pela sua aplicação. F
 
 <br />
 
-![image](https://user-images.githubusercontent.com/20371636/183740802-e8e0a8a4-0b96-472b-930e-abcaf37347a2.png)
-
-<br />
 
 ## Kafka x RabbitMQ
 
@@ -59,3 +116,7 @@ https://aws.amazon.com/pt/messaging/
 https://medium.com/@gcbrandao/google-cloud-pubsub-mensageria-no-gcp-com-java-springboot-e-spring-cloud-8319d37df977
 
 https://diogobemfica.com.br/Introducao-ao-rabbitmq#:~:text=Uma%20fila%20basicamente%20%C3%A9%20a,%C3%A9%20a%20primeira%20a%20sair.
+
+https://imasters.com.br/software/apache-kafka-entenda-conceitos-arquiteturas-e-componentes#:~:text=T%C3%B3pico%20%E2%80%93%20Um%20t%C3%B3pico%20%C3%A9%20uma,em%20banco%20de%20dados%20relacionais.
+
+https://ivanqueiroz.dev/2020/06/2020-06-14-conceitos-kafka.html
