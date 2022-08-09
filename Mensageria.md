@@ -86,11 +86,11 @@ Conceitos envolvidos no Kafka:
 
 <br />
 
-![image](https://user-images.githubusercontent.com/20371636/183740802-e8e0a8a4-0b96-472b-930e-abcaf37347a2.png)
+![image](https://user-images.githubusercontent.com/20371636/183742914-1d5d3fd6-613d-4ab9-87e7-06469883df47.png)
 
 <br />
 
-![image](https://user-images.githubusercontent.com/20371636/183742914-1d5d3fd6-613d-4ab9-87e7-06469883df47.png)
+![image](https://user-images.githubusercontent.com/20371636/183740802-e8e0a8a4-0b96-472b-930e-abcaf37347a2.png)
 
 <br />
 
@@ -120,3 +120,5 @@ https://diogobemfica.com.br/Introducao-ao-rabbitmq#:~:text=Uma%20fila%20basicame
 https://imasters.com.br/software/apache-kafka-entenda-conceitos-arquiteturas-e-componentes#:~:text=T%C3%B3pico%20%E2%80%93%20Um%20t%C3%B3pico%20%C3%A9%20uma,em%20banco%20de%20dados%20relacionais.
 
 https://ivanqueiroz.dev/2020/06/2020-06-14-conceitos-kafka.html
+
+https://www.cloudamqp.com/blog/part1-rabbitmq-for-beginners-what-is-rabbitmq.html
