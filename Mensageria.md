@@ -1,4 +1,4 @@
-> Vamos utilizar como base, os principais soluções de projetos open source (Rabbitmq, Kafka).
+> Vamos utilizar como base, os principais soluções de projetos open source (RabbitMQ, Kafka).
 
 Obs.: Todas as clouds tem suas próprias soluções de serviço de mensageria (Amazon Simple Queue Service 'SQS' / Google Cloud PubSub /  Azure Service Bus Topic).
 
@@ -41,7 +41,7 @@ Uma Message(mensagem) é nada mais que os dados enviados pela sua aplicação. F
 
 <br />
 
-## Kafka x RabbitMq
+## Kafka x RabbitMQ
 
 ![image](https://user-images.githubusercontent.com/20371636/183740434-5ba5fb12-106f-491a-abcf-5cd3755ec427.png)
 
