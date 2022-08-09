@@ -6,8 +6,6 @@ Obs.: Todas as clouds tem suas próprias soluções de serviço de mensageria (A
 
 A integração entre diferentes sistemas nem sempre é simples, já que, em muitos casos, são plataformas, tecnologias e protocolos distintos trabalhando de forma única. Há uma troca de mensagens ou de eventos entre sistemas, por isso ganhou o nome de mensageria. Padrão utilizado na arquitetura orientada a serviço [SOA](https://github.com/AndreBonatti/Arquitetura/wiki/Arquitetura-Software#arquitetura-orientada-a-servi%C3%A7o-vis%C3%83o-solu%C3%87%C3%83o) 
 
-<br />
-
 ### FILA
 
 O que é o RabbitMQ
@@ -39,6 +37,9 @@ Uma Message(mensagem) é nada mais que os dados enviados pela sua aplicação. F
 
 <br />
 
+![image](https://user-images.githubusercontent.com/20371636/183740802-e8e0a8a4-0b96-472b-930e-abcaf37347a2.png)
+
+<br />
 
 ## Kafka x RabbitMq
 
