@@ -101,6 +101,11 @@ Arquitetura de microservice é um conceito ligado à arquitetura de uma aplicaç
 
 <br /><br />
 
+![image](https://user-images.githubusercontent.com/20371636/224407368-38d93c01-3240-47ff-8f36-f95ef6f2087f.png)
+
+<br /><br />
+
+
 ## `POD`
 
 Um pod é um grupo de um ou mais containers, com recursos de armazenamento, rede compartilhada e uma especificação de como executar os contêineres. O conteúdo de um pod é sempre colocado e programado conjuntamente e executado em um contexto compartilhado. Um pod modela um "host lógico" específico do aplicativo. Ele contém um ou mais containers de aplicativo que são acoplados de forma relativamente forte. Em contexto fora da nuvem, os aplicativos executados na mesma máquina física ou virtual são análogos aos aplicativos da nuvem executados no mesmo host lógico.
