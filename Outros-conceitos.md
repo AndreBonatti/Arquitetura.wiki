@@ -7,7 +7,7 @@ O conceito de "random/aleatório" em computação refere-se à geração de valo
 
 * Aleatoriedade Verdadeira: Esse tipo de aleatoriedade é baseado em fontes de aleatoriedade física, como ruído atmosférico, movimento térmico ou outros fenômenos imprevisíveis. A aleatoriedade verdadeira é frequentemente usada em aplicações onde a segurança e a imprevisibilidade são críticas, como na geração de chaves criptográficas.
 
-Obs.: Mesmo usando eventos aleatórios como eventos naturais e outros dados reais para a criação da semente 'seed' de um algoritmo pseudo não o torna aleatório pois se fizer o input com o mesmo dado novamente terá a sequencia 
+Obs.: Mesmo usando eventos aleatórios como eventos naturais e outros dados reais para a criação da semente 'seed' de um algoritmo pseudo, não o torna aleatório pois se fizer o input/entrada com o mesmo dado, haverá novamente a sequencia e numa representação de aleatoriedade, teria que o input podesse gerar N output/saídas diferentes tornando aleatório.
 
 
 Exemplo abaixo utilizando java 
@@ -42,5 +42,38 @@ public class Main {
         return geracao.toString();
     }
 
+}
+```
+
+`Conceito Lista`
+
+* LIFO
+
+O conceito de LIFO (Last In, First Out) é comumente associado a uma estrutura de dados chamada de pilha. Uma pilha é uma coleção de elementos na qual o último elemento adicionado é o primeiro a ser removido.
+
+Exemplo abaixo usando java e a classe Stack, mas pode ser usado ArrayDeque e LinkedList.
+
+```
+import java.util.Stack;
+
+public class Main {
+
+    public static void main(String... args) {
+        Stack<Integer> pilha = new Stack<>();
+
+        pilha.push(10);
+        pilha.push(20);
+        pilha.push(30);
+
+        System.out.println("Elemento do topo: " + pilha.peek());
+
+        System.out.println("Tamanho da pilha: " + pilha.size());
+        
+        System.out.println("Numero processado : " + pilha.pop());
+
+        System.out.println("Novo elemento do topo: " + pilha.peek());
+
+        System.out.println("Tamanho da pilha: " + pilha.size());
+    }
 }
 ```
