@@ -9,6 +9,7 @@ O conceito de "random/aleatório" em computação refere-se à geração de valo
 
 Obs.: Mesmo usando eventos aleatórios como eventos naturais e outros dados reais para a criação da semente 'seed' de um algoritmo pseudo, não o torna aleatório pois se fizer o input/entrada com o mesmo dado, haverá novamente a sequencia e numa representação de aleatoriedade, teria que o input podesse gerar N output/saídas diferentes tornando aleatório.
 
+Mais exemplos matemáticos [random.org](https://www.random.org/)
 
 Exemplo abaixo utilizando java 
 
@@ -45,7 +46,7 @@ public class Main {
 }
 ```
 
-`Conceito Lista`
+`Conceito Lista LIFO x FIFO`
 
 * LIFO
 
