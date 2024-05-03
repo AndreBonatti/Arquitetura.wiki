@@ -84,4 +84,9 @@
   * Tópico
 * Kafka x RabbitMQ
 
+* Outros Conceitos
+ * Random Pseudo Aleatoriedade computação
+ * Lista LIFO x FIFO 
+ * Criptografia
+
 <br />
