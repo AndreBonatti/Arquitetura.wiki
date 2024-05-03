@@ -78,3 +78,33 @@ public class Main {
     }
 }
 ```
+
+* FIFO
+
+O conceito de FIFO (First In, First Out) é comumente associado a uma estrutura de dados chamada fila. Em uma fila, o primeiro elemento adicionado é o primeiro a ser removido.
+
+[Lista de prioridades](https://www.freecodecamp.org/portuguese/news/filas-de-prioridades-em-java-explicadas-e-com-exemplos/)
+
+```
+import java.util.LinkedList;
+import java.util.Queue;
+
+public class Main {
+    public static void main(String[] args) {
+
+        Queue<String> fila = new LinkedList<>();
+
+        fila.add("a");
+        fila.add("b");
+        fila.add("c");
+
+        fila.forEach((elemento) -> System.out.println("elemento: " + elemento));
+
+        System.out.println(" item processado: " + fila.poll());
+
+        System.out.println("tamanho da fila: " + fila.size());
+
+    }
+}
+```
+
