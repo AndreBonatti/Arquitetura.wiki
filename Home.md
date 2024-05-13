@@ -84,9 +84,10 @@
   * Tópico
 * Kafka x RabbitMQ
 
-[Outros Conceitos]()
+[Outros Conceitos](https://github.com/AndreBonatti/Arquitetura/wiki/Outros-conceitos)
 * Random Pseudo Aleatoriedade computação
 * Lista LIFO x FIFO 
 * Criptografia (Simétrica e Assimétrica)
+* IO escrita e leitura em arquivo
 
 <br />
