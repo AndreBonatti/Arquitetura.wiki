@@ -108,3 +108,4 @@ public class Main {
 }
 ```
 
+`Conceito criptografia simétrica e assimétrica. O que é hash afinal?`
