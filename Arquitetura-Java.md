@@ -140,11 +140,9 @@ public class Carro {
 ![image](https://user-images.githubusercontent.com/20371636/181511622-41dbcab4-e4f0-4770-b3b3-5c46bb2f9d1f.png)
 <br />
 
-### `Modificadores de acesso`
-<br />
-![image](https://github.com/AndreBonatti/Arquitetura/blob/main/images/modificador_acesso.png)
+### `Modificadores acesso`
 
-<br />
+![](https://github.com/AndreBonatti/Arquitetura/blob/main/images/modificador_acesso.png)
 
 ### `Herança`
  
