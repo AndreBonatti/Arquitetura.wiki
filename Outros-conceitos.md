@@ -1,4 +1,4 @@
-`Conceito Random`
+### `Conceito Random`
 
 
 O conceito de "random/aleatório" em computação refere-se à geração de valores ou eventos que não podem ser previstos com precisão e que não seguem um padrão previsível. A aleatoriedade é uma característica fundamental em várias áreas da computação, incluindo segurança, simulações, jogos e algoritmos de otimização.
@@ -46,7 +46,7 @@ public class Main {
 }
 ```
 
-`Conceito Lista LIFO x FIFO`
+### `Conceito Lista LIFO x FIFO`
 
 * LIFO
 
@@ -108,7 +108,7 @@ public class Main {
 }
 ```
 
-`Conceito criptografia simétrica e assimétrica. O que é hash afinal?`
+### `Conceito criptografia simétrica e assimétrica. O que é hash?`
 
 Criptografia é o processo de codificar informações de forma que apenas pessoas autorizadas possam decifrá-las. Envolve a transformação de dados em um formato ilegível usando algoritmos matemáticos e chaves, tornando os dados ininteligíveis para qualquer pessoa que não tenha a chave de descriptografia adequada. Existem duas formas principais de criptografia:
 
