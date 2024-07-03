@@ -142,7 +142,7 @@ public class Carro {
 
 ### `Modificadores de acesso`
 <br />
-![image](https://github.com/AndreBonatti/Arquitetura/assets/20371636/cd26b78b-4011-4ca9-a662-85e03690783a)
+![image](https://github.com/AndreBonatti/Arquitetura/blob/main/images/modificador_acesso.png)
 
 <br />
 
